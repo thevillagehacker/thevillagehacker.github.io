@@ -10,6 +10,10 @@ published: 2024-12-10
 slug: os-command-injection-login-rce
 severity: critical
 target: Asset Management // Login Pre-Check // Windows Host
+kind: original
+finding: OS command injection
+impact: Unauthenticated RCE on Windows
+tags: rce, windows, injection
 ---
 
 ## Summary

@@ -10,6 +10,12 @@ published: 2026-04-17
 slug: ni8mare-n8n-unauth-rce
 severity: critical
 target: n8n // Form Workflows // File Read
+kind: advisory
+finding: Content-type confusion / arbitrary file read
+impact: Unauthenticated file read on n8n
+versions: 1.65.0 to < 1.121.0
+credit: Dor Attias, Cyera
+tags: n8n, file-read
 ---
 
 ## Why this finding matters

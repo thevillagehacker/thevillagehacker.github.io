@@ -90,6 +90,7 @@ from __future__ import annotations
 
 import argparse
 import html
+import json
 import re
 import sys
 from datetime import date
@@ -125,32 +126,45 @@ SITE_SUFFIX = "thevillagehacker"
 # NOTE: Asset URLs are root-absolute (/assets/...) so styles load when the site is
 # served from the repo root (python -m http.server, GitHub Pages, Live Server at root).
 # Relative ../assets paths break if the preview server root is the posts/ folder.
+THEME_BOOT = (
+    "<script>(function(){try{var t=localStorage.getItem('tvh_theme');"
+    "if(t!=='light'&&t!=='dark')t='light';"
+    "document.documentElement.setAttribute('data-theme',t);"
+    "var m=document.querySelector('meta[name=\"theme-color\"]');"
+    "if(m)m.setAttribute('content',t==='light'?'#ffffff':'#121318');"
+    "}catch(e){document.documentElement.setAttribute('data-theme','light');}"
+    "})();</script>"
+)
+
 POST_TEMPLATE = """\
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover"/>
+<meta name="theme-color" content="#ffffff"/>
+{theme_boot}
 <title>{title_html} — {site_suffix}</title>
 <meta name="description" content="{description_html}"/>
 <link rel="canonical" href="{canonical_url}"/>
+<link rel="alternate" type="application/rss+xml" title="thevillagehacker research" href="https://thevillagehacker.com/rss.xml"/>
 <meta property="og:type" content="article"/>
 <meta property="og:site_name" content="thevillagehacker"/>
 <meta property="og:url" content="{canonical_url}"/>
 <meta property="og:title" content="{title_html} — {site_suffix}"/>
 <meta property="og:description" content="{description_html}"/>
-<meta property="og:image" content="https://thevillagehacker.com/assets/images/img.png"/>
-<meta property="og:image:width" content="1673"/>
-<meta property="og:image:height" content="940"/>
-<meta property="og:image:alt" content="thevillagehacker — Security Researcher"/>
+<meta property="og:image" content="{og_image}"/>
+<meta property="og:image:alt" content="{og_image_alt}"/>
+<meta property="article:published_time" content="{published_html}"/>
 <meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:site" content="@thevillagehackr"/>
 <meta name="twitter:title" content="{title_html} — {site_suffix}"/>
 <meta name="twitter:description" content="{description_html}"/>
-<meta name="twitter:image" content="https://thevillagehacker.com/assets/images/img.png"/>
+<meta name="twitter:image" content="{og_image}"/>
+<script type="application/ld+json">{json_ld}</script>
 <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/assets/images/favicon-32.png" type="image/png" sizes="32x32">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png" sizes="180x180">
-<meta name="theme-color" content="#ffffff"/>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -159,6 +173,7 @@ POST_TEMPLATE = """\
 </head>
 
 <body id="top" class="landing-page post-page">
+<a class="skip-link" href="#main">Skip to content</a>
 
 <nav class="top-nav landing-nav">
     <div class="nav-inner landing-nav-inner">
@@ -175,13 +190,13 @@ POST_TEMPLATE = """\
     </div>
 </nav>
 
-<div class="container archive-container post-container">
+<div class="container archive-container post-container" id="main">
 
 <header class="post-header">
     <a class="post-back" href="/blog.html">Blog</a>
     <div class="intel-kicker">
         <span class="pulse-ring"></span>
-        <span>{tag_html}</span>
+        <span>{kicker_html}</span>
     </div>
     <h1>{title_html}</h1>
     <p class="intel-lead post-dek">{subtitle_html}</p>
@@ -189,7 +204,9 @@ POST_TEMPLATE = """\
         <span>{researcher_html}</span>
         <time datetime="{published_html}">{published_html}</time>
         <span>{platform_html}</span>
+        <span>{severity_label_html}</span>
     </div>
+    {facts_html}
 </header>
 
 <article>
@@ -496,6 +513,15 @@ def resolve_meta(raw: dict[str, str], md_path: Path) -> dict[str, str]:
     researcher = raw.get("researcher") or DEFAULT_RESEARCHER
     severity = raw.get("severity") or "critical"
     target = raw.get("target") or subtitle or tag
+    kind = (raw.get("kind") or "").strip().lower()
+    if kind not in ("original", "advisory"):
+        kind = ""
+    finding = raw.get("finding") or raw.get("class") or ""
+    impact = raw.get("impact") or ""
+    versions = raw.get("versions") or ""
+    credit = raw.get("credit") or ""
+    tags = raw.get("tags") or ""
+    image = raw.get("image") or ""
 
     return {
         "title": title,
@@ -510,7 +536,83 @@ def resolve_meta(raw: dict[str, str], md_path: Path) -> dict[str, str]:
         "slug": slug,
         "severity": severity,
         "target": target,
+        "kind": kind,
+        "finding": finding,
+        "impact": impact,
+        "versions": versions,
+        "credit": credit,
+        "tags": tags,
+        "image": image,
     }
+
+
+def kind_label(kind: str) -> str:
+    if kind == "advisory":
+        return "Advisory"
+    if kind == "original":
+        return "Original"
+    return ""
+
+
+def resolve_og_image(meta: dict[str, str]) -> str:
+    raw = (meta.get("image") or "").strip()
+    if raw.startswith("http://") or raw.startswith("https://"):
+        return raw
+    if raw.startswith("/"):
+        return f"https://thevillagehacker.com{raw}"
+    if raw:
+        return f"https://thevillagehacker.com/{raw.lstrip('/')}"
+    slug = meta.get("slug") or "post"
+    for ext in (".jpg", ".jpeg", ".png", ".webp"):
+        local = ROOT / "assets" / "images" / "blogs" / f"{slug}{ext}"
+        if local.is_file():
+            return f"https://thevillagehacker.com/assets/images/blogs/{slug}{ext}"
+    return "https://thevillagehacker.com/assets/images/img.png"
+
+
+def build_facts_html(meta: dict[str, str]) -> str:
+    rows: list[tuple[str, str]] = []
+    label = kind_label(meta.get("kind") or "")
+    if label:
+        rows.append(("Kind", f"{label} research" if label == "Original" else "Advisory breakdown"))
+    if meta.get("finding"):
+        rows.append(("Class", meta["finding"]))
+    if meta.get("impact"):
+        rows.append(("Impact", meta["impact"]))
+    if meta.get("versions"):
+        rows.append(("Versions", meta["versions"]))
+    if meta.get("credit"):
+        rows.append(("Credit", meta["credit"]))
+    if not rows:
+        return ""
+    inner = "\n".join(
+        f"        <div><dt>{esc(k)}</dt><dd>{esc(v)}</dd></div>" for k, v in rows
+    )
+    return f'<dl class="post-facts">\n{inner}\n    </dl>'
+
+
+def build_json_ld(meta: dict[str, str], canonical_url: str, og_image: str) -> str:
+    payload = {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "headline": meta["title"],
+        "description": meta["description"],
+        "datePublished": meta["published"],
+        "url": canonical_url,
+        "mainEntityOfPage": canonical_url,
+        "image": og_image,
+        "author": {
+            "@type": "Person",
+            "name": meta["researcher"],
+            "url": "https://thevillagehacker.com/",
+        },
+        "publisher": {
+            "@type": "Person",
+            "name": "Naveen Jagadeesan",
+            "url": "https://thevillagehacker.com/",
+        },
+    }
+    return json.dumps(payload, ensure_ascii=True).replace("</", "<\\/")
 
 
 def esc(s: str) -> str:
@@ -520,19 +622,27 @@ def esc(s: str) -> str:
 def build_page(meta: dict[str, str], article_html: str) -> str:
     slug = meta.get("slug") or "post"
     canonical_url = f"https://thevillagehacker.com/posts/{slug}.html"
+    og_image = resolve_og_image(meta)
+    kind = kind_label(meta.get("kind") or "")
+    kicker = " · ".join(part for part in (kind.upper(), meta["tag"]) if part)
+    _css, sev_label = severity_tag_class(meta["severity"])
     return POST_TEMPLATE.format(
+        theme_boot=THEME_BOOT,
         title_html=esc(meta["title"]),
         description_html=esc(meta["description"]),
-        banner_html=esc(meta["banner"]),
-        tag_html=esc(meta["tag"]),
+        kicker_html=esc(kicker),
         subtitle_html=esc(meta["subtitle"]),
         researcher_html=esc(meta["researcher"]),
         published_html=esc(meta["published"]),
         platform_html=esc(meta["platform"]),
+        severity_label_html=esc(sev_label),
+        facts_html=build_facts_html(meta),
         article_html=article_html,
-        year=esc(meta["year"]),
         site_suffix=SITE_SUFFIX,
         canonical_url=esc(canonical_url),
+        og_image=esc(og_image),
+        og_image_alt=esc(meta["title"]),
+        json_ld=build_json_ld(meta, canonical_url, og_image),
     )
 
 
@@ -619,11 +729,23 @@ def research_item_html(
     href = post_href(out_name)
     blurb = tile_blurb(meta, max_len=220)
     published = meta.get("published") or meta.get("year") or ""
+    kind = (meta.get("kind") or "").strip().lower()
+    kind_span = ""
+    if kind == "advisory":
+        kind_span = '<span class="post-card-tag tag-advisory">ADVISORY</span>'
+    elif kind == "original":
+        kind_span = '<span class="post-card-tag tag-original">ORIGINAL</span>'
+    topics = [t.strip() for t in (meta.get("tags") or "").split(",") if t.strip()]
+    topic_html = "".join(
+        f'<span class="post-card-topic">{esc(t)}</span>' for t in topics[:4]
+    )
     return f"""\
-                <a class="post-card" href="{esc(href)}" data-published="{esc(published)}" data-severity="{esc(meta['severity'].lower())}">
+                <a class="post-card" href="{esc(href)}" data-published="{esc(published)}" data-severity="{esc(meta['severity'].lower())}" data-kind="{esc(kind)}">
                     <div class="post-card-kicker">
                         <time datetime="{esc(published)}">{esc(published)}</time>
+                        {kind_span}
                         <span class="post-card-tag {css}">{label}</span>
+                        {topic_html}
                     </div>
                     <h2>{esc(meta['title'])}</h2>
                     <p>{esc(blurb)}</p>
@@ -921,7 +1043,105 @@ def publish_to_blog(
 
     if html_out != original:
         blog_path.write_text(html_out, encoding="utf-8", newline="\n")
+    if not dry_run:
+        try:
+            rebuild_feeds(html_out)
+        except OSError as exc:
+            print(f"warning: feeds not updated: {exc}", file=sys.stderr)
     return status
+
+
+def _cards_from_blog(blog_html: str) -> list[dict[str, str]]:
+    cards: list[dict[str, str]] = []
+    for match in RE_POST_CARD.finditer(blog_html):
+        block = match.group(0)
+        href_m = re.search(r'href="([^"]+)"', block)
+        title_m = re.search(r"<h2>(.*?)</h2>", block, re.DOTALL)
+        desc_m = re.search(r"<p>(.*?)</p>", block, re.DOTALL)
+        date_m = re.search(r'data-published="([^"]+)"', block)
+        if not href_m or not title_m:
+            continue
+        href = href_m.group(1)
+        loc = href if href.startswith("http") else f"https://thevillagehacker.com{href}"
+        cards.append(
+            {
+                "href": loc,
+                "title": html.unescape(re.sub(r"<[^>]+>", "", title_m.group(1))).strip(),
+                "description": html.unescape(
+                    re.sub(r"<[^>]+>", "", desc_m.group(1) if desc_m else "")
+                ).strip(),
+                "published": date_m.group(1) if date_m else "",
+            }
+        )
+    return cards
+
+
+def rebuild_feeds(blog_html: str | None = None) -> None:
+    """Write rss.xml and sitemap.xml from the current blog archive."""
+    if blog_html is None:
+        blog_html = BLOG_HTML.read_text(encoding="utf-8")
+    cards = _cards_from_blog(blog_html)
+    today = date.today().isoformat()
+
+    items = []
+    for card in cards:
+        pub = card["published"] or today
+        items.append(
+            "\n".join(
+                [
+                    "    <item>",
+                    f"      <title>{esc(card['title'])}</title>",
+                    f"      <link>{esc(card['href'])}</link>",
+                    f"      <guid>{esc(card['href'])}</guid>",
+                    f"      <pubDate>{esc(pub)}</pubDate>",
+                    f"      <description>{esc(card['description'])}</description>",
+                    "    </item>",
+                ]
+            )
+        )
+    rss = "\n".join(
+        [
+            '<?xml version="1.0" encoding="UTF-8"?>',
+            '<rss version="2.0">',
+            "  <channel>",
+            "    <title>thevillagehacker</title>",
+            "    <link>https://thevillagehacker.com/</link>",
+            "    <description>Vulnerability research notes from Naveen Jagadeesan.</description>",
+            "    <language>en</language>",
+            *items,
+            "  </channel>",
+            "</rss>",
+            "",
+        ]
+    )
+    (ROOT / "rss.xml").write_text(rss, encoding="utf-8", newline="\n")
+
+    urls = [
+        ("https://thevillagehacker.com/", today, "weekly"),
+        ("https://thevillagehacker.com/blog.html", today, "weekly"),
+        ("https://thevillagehacker.com/ctf.html", today, "monthly"),
+    ]
+    for card in cards:
+        urls.append((card["href"], card["published"] or today, "yearly"))
+    url_xml = []
+    for loc, lastmod, freq in urls:
+        url_xml.append(
+            "  <url>\n"
+            f"    <loc>{esc(loc)}</loc>\n"
+            f"    <lastmod>{esc(lastmod)}</lastmod>\n"
+            f"    <changefreq>{freq}</changefreq>\n"
+            "  </url>"
+        )
+    sitemap = "\n".join(
+        [
+            '<?xml version="1.0" encoding="UTF-8"?>',
+            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
+            *url_xml,
+            "</urlset>",
+            "",
+        ]
+    )
+    (ROOT / "sitemap.xml").write_text(sitemap, encoding="utf-8", newline="\n")
 
 
 # ---------------------------------------------------------------------------

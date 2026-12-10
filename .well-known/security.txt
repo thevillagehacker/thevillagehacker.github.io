@@ -1,0 +1,4 @@
+Contact: https://linkedin.com/in/thevillagehacker
+Expires: 2027-12-10T00:00:00.000Z
+Canonical: https://thevillagehacker.com/.well-known/security.txt
+Preferred-Languages: en

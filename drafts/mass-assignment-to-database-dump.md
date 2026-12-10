@@ -10,6 +10,10 @@ published: 2023-07-13
 slug: mass-assignment-to-database-dump
 severity: critical
 target: Node.js API // Profile Update // MySQL
+kind: original
+finding: Mass assignment to SQL injection
+impact: Full database extraction
+tags: sqli, mass-assignment, node
 ---
 
 ## Summary

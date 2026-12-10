@@ -10,6 +10,10 @@ published: 2023-02-15
 slug: client-side-encryption-reverse-engineering
 severity: high
 target: Multi-App CDN // Encrypted REST // reCAPTCHA
+kind: original
+finding: Client-side crypto obscurity
+impact: API automation
+tags: crypto, web
 ---
 
 ## Summary

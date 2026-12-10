@@ -10,6 +10,10 @@ published: 2023-03-30
 slug: ato-session-storage-authorization
 severity: critical
 target: Financial SaaS // SessionStorage // User Lookup API
+kind: original
+finding: Client-side authorization
+impact: Account takeover
+tags: authz, ato, spa
 ---
 
 ## Summary

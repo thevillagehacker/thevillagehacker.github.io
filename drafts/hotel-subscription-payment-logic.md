@@ -10,6 +10,10 @@ published: 2023-10-31
 slug: hotel-subscription-payment-logic
 severity: high
 target: B2B Hotels // Membership Tiers // Purchase Add-Ons
+kind: original
+finding: Business logic / payment bypass
+impact: Unpaid membership activation
+tags: logic, crypto, web
 ---
 
 ## Summary

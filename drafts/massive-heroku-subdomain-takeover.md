@@ -10,6 +10,10 @@ published: 2021-05-08
 slug: massive-heroku-subdomain-takeover
 severity: high
 target: Corporate DNS // Heroku CNAMEs // Dangling Records
+kind: original
+finding: Dangling DNS / subdomain takeover
+impact: Control of corporate hostnames
+tags: dns, takeover
 ---
 
 ## Summary

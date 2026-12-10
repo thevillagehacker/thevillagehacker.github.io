@@ -4,27 +4,30 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <title>CTF Writeups — thevillagehacker</title>
-    <meta name="description" content="Proving Grounds Play and Practice walkthroughs.">
+    <meta name="description" content="Proving Grounds Play and Practice walkthroughs. Full notes on GitBook.">
 
     <link rel="canonical" href="https://thevillagehacker.com/ctf.html">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="thevillagehacker">
     <meta property="og:url" content="https://thevillagehacker.com/ctf.html">
     <meta property="og:title" content="CTF Writeups — thevillagehacker">
-    <meta property="og:description" content="Proving Grounds Play and Practice walkthroughs.">
+    <meta property="og:description" content="Proving Grounds Play and Practice walkthroughs. Full notes on GitBook.">
     <meta property="og:image" content="https://thevillagehacker.com/assets/images/img.png">
     <meta property="og:image:width" content="1673">
     <meta property="og:image:height" content="940">
     <meta property="og:image:alt" content="thevillagehacker — Security Researcher">
     <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="@thevillagehackr">
     <meta name="twitter:title" content="CTF Writeups — thevillagehacker">
-    <meta name="twitter:description" content="Proving Grounds Play and Practice walkthroughs.">
+    <meta name="twitter:description" content="Proving Grounds Play and Practice walkthroughs. Full notes on GitBook.">
     <meta name="twitter:image" content="https://thevillagehacker.com/assets/images/img.png">
 
     <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
     <link rel="icon" href="/assets/images/favicon-32.png" type="image/png" sizes="32x32">
     <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png" sizes="180x180">
     <meta name="theme-color" content="#ffffff">
+    <script>(function(){try{var t=localStorage.getItem("tvh_theme");if(t!=="light"&&t!=="dark")t="light";document.documentElement.setAttribute("data-theme",t);var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute("content",t==="light"?"#ffffff":"#121318");}catch(e){document.documentElement.setAttribute("data-theme","light");}})();</script>
+    <link rel="alternate" type="application/rss+xml" title="thevillagehacker research" href="https://thevillagehacker.com/rss.xml">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -32,7 +35,8 @@
     <link rel="stylesheet" href="/assets/css/style.css">
 </head>
 
-<body class="landing-page blog-archive">
+<body class="landing-page blog-archive ctf-page">
+    <a class="skip-link" href="#main">Skip to content</a>
 
     <nav class="top-nav landing-nav">
         <div class="nav-inner landing-nav-inner">
@@ -49,7 +53,7 @@
         </div>
     </nav>
 
-    <div class="container landing-container archive-container">
+    <div class="container landing-container archive-container" id="main">
         <section class="intel-hero" aria-label="CTF writeups">
             <div class="intel-hero-main">
                 <div class="intel-kicker">
@@ -58,699 +62,115 @@
                 </div>
                 <h1 class="intel-title">CTF writeups</h1>
                 <p class="intel-lead">
-                    Proving Grounds Play and Practice notes.
-                    Each walkthrough opens on GitBook.
+                    Proving Grounds Play and Practice. Each row opens the walkthrough on GitBook.
                 </p>
-                <p class="post-count-line" id="post-count">76 writeups</p>
+                <p class="post-count-line" id="ctf-count">76 boxes · 51 play · 25 practice</p>
             </div>
         </section>
 
-        <div class="post-index" id="writeup-list">
-<a class="post-card" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2024-06-20-proving_grounds_practice_sybaris" target="_blank" rel="noopener">
-                    <div class="post-card-kicker">
-                        <time datetime="2024-06-20">2024-06-20</time>
-                        <span class="post-card-tag">PRACTICE</span>
-                    </div>
-                    <h2>Sybaris</h2>
-                    <p>Proving Grounds Practice walkthrough.</p>
-                    <span class="post-card-more">Open</span>
-                </a>
-<a class="post-card" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2024-05-20-proving_grounds_practice_potfish" target="_blank" rel="noopener">
-                    <div class="post-card-kicker">
-                        <time datetime="2024-05-20">2024-05-20</time>
-                        <span class="post-card-tag">PRACTICE</span>
-                    </div>
-                    <h2>Potfish</h2>
-                    <p>Proving Grounds Practice walkthrough.</p>
-                    <span class="post-card-more">Open</span>
-                </a>
-<a class="post-card" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2024-04-28-proving_grounds_practice_zenphoto" target="_blank" rel="noopener">
-                    <div class="post-card-kicker">
-                        <time datetime="2024-04-28">2024-04-28</time>
-                        <span class="post-card-tag">PRACTICE</span>
-                    </div>
-                    <h2>ZenPhoto</h2>
-                    <p>Proving Grounds Practice walkthrough.</p>
-                    <span class="post-card-more">Open</span>
-                </a>
-<a class="post-card" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2024-04-12-proving_grounds_practice_peppo" target="_blank" rel="noopener">
-                    <div class="post-card-kicker">
-                        <time datetime="2024-04-12">2024-04-12</time>
-                        <span class="post-card-tag">PRACTICE</span>
-                    </div>
-                    <h2>Peppo</h2>
-                    <p>Proving Grounds Practice walkthrough.</p>
-                    <span class="post-card-more">Open</span>
-                </a>
-<a class="post-card" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2024-03-27-proving_grounds_practice_hetemit" target="_blank" rel="noopener">
-                    <div class="post-card-kicker">
-                        <time datetime="2024-03-27">2024-03-27</time>
-                        <span class="post-card-tag">PRACTICE</span>
-                    </div>
-                    <h2>Hetemit</h2>
-                    <p>Proving Grounds Practice walkthrough.</p>
-                    <span class="post-card-more">Open</span>
-                </a>
-<a class="post-card" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2024-03-07-proving_grounds_practice_zino" target="_blank" rel="noopener">
-                    <div class="post-card-kicker">
-                        <time datetime="2024-03-07">2024-03-07</time>
-                        <span class="post-card-tag">PRACTICE</span>
-                    </div>
-                    <h2>Zino</h2>
-                    <p>Proving Grounds Practice walkthrough.</p>
-                    <span class="post-card-more">Open</span>
-                </a>
-<a class="post-card" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2024-02-25-proving_grounds_practice_hunit" target="_blank" rel="noopener">
-                    <div class="post-card-kicker">
-                        <time datetime="2024-02-25">2024-02-25</time>
-                        <span class="post-card-tag">PRACTICE</span>
-                    </div>
-                    <h2>Hunit</h2>
-                    <p>Proving Grounds Practice walkthrough.</p>
-                    <span class="post-card-more">Open</span>
-                </a>
-<a class="post-card" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2024-02-08-proving_grounds_practice_dibble" target="_blank" rel="noopener">
-                    <div class="post-card-kicker">
-                        <time datetime="2024-02-08">2024-02-08</time>
-                        <span class="post-card-tag">PRACTICE</span>
-                    </div>
-                    <h2>Dibble</h2>
-                    <p>Proving Grounds Practice walkthrough.</p>
-                    <span class="post-card-more">Open</span>
-                </a>
-<a class="post-card" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2024-01-15-proving_grounds_practice_banzai" target="_blank" rel="noopener">
-                    <div class="post-card-kicker">
-                        <time datetime="2024-01-15">2024-01-15</time>
-                        <span class="post-card-tag">PRACTICE</span>
-                    </div>
-                    <h2>Banzai</h2>
-                    <p>Proving Grounds Practice walkthrough.</p>
-                    <span class="post-card-more">Open</span>
-                </a>
-<a class="post-card" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2024-01-05-proving_grounds_practice_nibbles" target="_blank" rel="noopener">
-                    <div class="post-card-kicker">
-                        <time datetime="2024-01-05">2024-01-05</time>
-                        <span class="post-card-tag">PRACTICE</span>
-                    </div>
-                    <h2>Nibbles</h2>
-                    <p>Proving Grounds Practice walkthrough.</p>
-                    <span class="post-card-more">Open</span>
-                </a>
-<a class="post-card" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-12-30-proving_grounds_practice_fail" target="_blank" rel="noopener">
-                    <div class="post-card-kicker">
-                        <time datetime="2023-12-30">2023-12-30</time>
-                        <span class="post-card-tag">PRACTICE</span>
-                    </div>
-                    <h2>Fail</h2>
-                    <p>Proving Grounds Practice walkthrough.</p>
-                    <span class="post-card-more">Open</span>
-                </a>
-<a class="post-card" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-10-21-proving_grounds_practice-wombo" target="_blank" rel="noopener">
-                    <div class="post-card-kicker">
-                        <time datetime="2023-10-21">2023-10-21</time>
-                        <span class="post-card-tag">PRACTICE</span>
-                    </div>
-                    <h2>Wombo</h2>
-                    <p>Proving Grounds Practice walkthrough.</p>
-                    <span class="post-card-more">Open</span>
-                </a>
-<a class="post-card" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-10-19-proving_grounds_practice-payday" target="_blank" rel="noopener">
-                    <div class="post-card-kicker">
-                        <time datetime="2023-10-19">2023-10-19</time>
-                        <span class="post-card-tag">PLAY</span>
-                    </div>
-                    <h2>Payday</h2>
-                    <p>Proving Grounds Play walkthrough.</p>
-                    <span class="post-card-more">Open</span>
-                </a>
-<a class="post-card" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-10-16-proving_grounds_practice-hawat" target="_blank" rel="noopener">
-                    <div class="post-card-kicker">
-                        <time datetime="2023-10-16">2023-10-16</time>
-                        <span class="post-card-tag">PLAY</span>
-                    </div>
-                    <h2>Hawat</h2>
-                    <p>Proving Grounds Play walkthrough.</p>
-                    <span class="post-card-more">Open</span>
-                </a>
-<a class="post-card" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-10-15-proving_grounds_practice-glpi" target="_blank" rel="noopener">
-                    <div class="post-card-kicker">
-                        <time datetime="2023-10-15">2023-10-15</time>
-                        <span class="post-card-tag">PLAY</span>
-                    </div>
-                    <h2>GLPI</h2>
-                    <p>Proving Grounds Play walkthrough.</p>
-                    <span class="post-card-more">Open</span>
-                </a>
-<a class="post-card" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-10-14-proving_grounds_practice-fractal" target="_blank" rel="noopener">
-                    <div class="post-card-kicker">
-                        <time datetime="2023-10-14">2023-10-14</time>
-                        <span class="post-card-tag">PLAY</span>
-                    </div>
-                    <h2>Fractal</h2>
-                    <p>Proving Grounds Play walkthrough.</p>
-                    <span class="post-card-more">Open</span>
-                </a>
-<a class="post-card" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-10-09-proving_grounds_practice-muddy" target="_blank" rel="noopener">
-                    <div class="post-card-kicker">
-                        <time datetime="2023-10-09">2023-10-09</time>
-                        <span class="post-card-tag">PLAY</span>
-                    </div>
-                    <h2>Muddy</h2>
-                    <p>Proving Grounds Play walkthrough.</p>
-                    <span class="post-card-more">Open</span>
-                </a>
-<a class="post-card" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-10-08-proving_grounds_practice-wheels" target="_blank" rel="noopener">
-                    <div class="post-card-kicker">
-                        <time datetime="2023-10-08">2023-10-08</time>
-                        <span class="post-card-tag">PLAY</span>
-                    </div>
-                    <h2>Wheels</h2>
-                    <p>Proving Grounds Play walkthrough.</p>
-                    <span class="post-card-more">Open</span>
-                </a>
-<a class="post-card" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-10-07-proving_grounds_practice-levram" target="_blank" rel="noopener">
-                    <div class="post-card-kicker">
-                        <time datetime="2023-10-07">2023-10-07</time>
-                        <span class="post-card-tag">PLAY</span>
-                    </div>
-                    <h2>Levram</h2>
-                    <p>Proving Grounds Play walkthrough.</p>
-                    <span class="post-card-more">Open</span>
-                </a>
-<a class="post-card" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-10-06-proving_grounds_practice-flimsy" target="_blank" rel="noopener">
-                    <div class="post-card-kicker">
-                        <time datetime="2023-10-06">2023-10-06</time>
-                        <span class="post-card-tag">PLAY</span>
-                    </div>
-                    <h2>Flimsy</h2>
-                    <p>Proving Grounds Play walkthrough.</p>
-                    <span class="post-card-more">Open</span>
-                </a>
-<a class="post-card" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-10-05-proving_grounds_practice-astronaut" target="_blank" rel="noopener">
-                    <div class="post-card-kicker">
-                        <time datetime="2023-10-05">2023-10-05</time>
-                        <span class="post-card-tag">PLAY</span>
-                    </div>
-                    <h2>Astronaut</h2>
-                    <p>Proving Grounds Play walkthrough.</p>
-                    <span class="post-card-more">Open</span>
-                </a>
-<a class="post-card" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-10-05-proving_grounds_practice-bratarina" target="_blank" rel="noopener">
-                    <div class="post-card-kicker">
-                        <time datetime="2023-10-05">2023-10-05</time>
-                        <span class="post-card-tag">PLAY</span>
-                    </div>
-                    <h2>Bratarina</h2>
-                    <p>Proving Grounds Play walkthrough.</p>
-                    <span class="post-card-more">Open</span>
-                </a>
-<a class="post-card" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-10-04-proving_grounds_practice-codo" target="_blank" rel="noopener">
-                    <div class="post-card-kicker">
-                        <time datetime="2023-10-04">2023-10-04</time>
-                        <span class="post-card-tag">PLAY</span>
-                    </div>
-                    <h2>Codo</h2>
-                    <p>Proving Grounds Play walkthrough.</p>
-                    <span class="post-card-more">Open</span>
-                </a>
-<a class="post-card" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-10-03-proving_grounds_practice-fanatastic" target="_blank" rel="noopener">
-                    <div class="post-card-kicker">
-                        <time datetime="2023-10-03">2023-10-03</time>
-                        <span class="post-card-tag">PRACTICE</span>
-                    </div>
-                    <h2>Fanatastic</h2>
-                    <p>Proving Grounds Practice walkthrough.</p>
-                    <span class="post-card-more">Open</span>
-                </a>
-<a class="post-card" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-10-02-proving_grounds_play-btrsys2.1" target="_blank" rel="noopener">
-                    <div class="post-card-kicker">
-                        <time datetime="2023-10-02">2023-10-02</time>
-                        <span class="post-card-tag">PLAY</span>
-                    </div>
-                    <h2>BTRSys2.1</h2>
-                    <p>Proving Grounds Play walkthrough.</p>
-                    <span class="post-card-more">Open</span>
-                </a>
-<a class="post-card" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-10-02-proving_grounds_play-stapler" target="_blank" rel="noopener">
-                    <div class="post-card-kicker">
-                        <time datetime="2023-10-02">2023-10-02</time>
-                        <span class="post-card-tag">PLAY</span>
-                    </div>
-                    <h2>Stapler</h2>
-                    <p>Proving Grounds Play walkthrough.</p>
-                    <span class="post-card-more">Open</span>
-                </a>
-<a class="post-card" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-10-01-proving_grounds_play-empire-breakout" target="_blank" rel="noopener">
-                    <div class="post-card-kicker">
-                        <time datetime="2023-10-01">2023-10-01</time>
-                        <span class="post-card-tag">PLAY</span>
-                    </div>
-                    <h2>Empire-breakout</h2>
-                    <p>Proving Grounds Play walkthrough.</p>
-                    <span class="post-card-more">Open</span>
-                </a>
-<a class="post-card" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-10-01-proving_grounds_play-sunsetdecoy" target="_blank" rel="noopener">
-                    <div class="post-card-kicker">
-                        <time datetime="2023-10-01">2023-10-01</time>
-                        <span class="post-card-tag">PLAY</span>
-                    </div>
-                    <h2>SunsetDecoy</h2>
-                    <p>Proving Grounds Play walkthrough.</p>
-                    <span class="post-card-more">Open</span>
-                </a>
-<a class="post-card" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-09-30-proving_grounds_play-bbscute" target="_blank" rel="noopener">
-                    <div class="post-card-kicker">
-                        <time datetime="2023-09-30">2023-09-30</time>
-                        <span class="post-card-tag">PLAY</span>
-                    </div>
-                    <h2>BBSCute</h2>
-                    <p>Proving Grounds Play walkthrough.</p>
-                    <span class="post-card-more">Open</span>
-                </a>
-<a class="post-card" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-09-30-proving_grounds_play-ha-natraj" target="_blank" rel="noopener">
-                    <div class="post-card-kicker">
-                        <time datetime="2023-09-30">2023-09-30</time>
-                        <span class="post-card-tag">PLAY</span>
-                    </div>
-                    <h2>Ha-natraj</h2>
-                    <p>Proving Grounds Play walkthrough.</p>
-                    <span class="post-card-more">Open</span>
-                </a>
-<a class="post-card" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-09-29-proving_grounds_play-gaara" target="_blank" rel="noopener">
-                    <div class="post-card-kicker">
-                        <time datetime="2023-09-29">2023-09-29</time>
-                        <span class="post-card-tag">PLAY</span>
-                    </div>
-                    <h2>Gaara</h2>
-                    <p>Proving Grounds Play walkthrough.</p>
-                    <span class="post-card-more">Open</span>
-                </a>
-<a class="post-card" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-09-28-proving_grounds_play-katana" target="_blank" rel="noopener">
-                    <div class="post-card-kicker">
-                        <time datetime="2023-09-28">2023-09-28</time>
-                        <span class="post-card-tag">PLAY</span>
-                    </div>
-                    <h2>Katana</h2>
-                    <p>Proving Grounds Play walkthrough.</p>
-                    <span class="post-card-more">Open</span>
-                </a>
-<a class="post-card" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-09-27-proving_grounds_play-lampiao" target="_blank" rel="noopener">
-                    <div class="post-card-kicker">
-                        <time datetime="2023-09-27">2023-09-27</time>
-                        <span class="post-card-tag">PLAY</span>
-                    </div>
-                    <h2>Lampiao</h2>
-                    <p>Proving Grounds Play walkthrough.</p>
-                    <span class="post-card-more">Open</span>
-                </a>
-<a class="post-card" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-09-25-proving_grounds_play-monitoring" target="_blank" rel="noopener">
-                    <div class="post-card-kicker">
-                        <time datetime="2023-09-25">2023-09-25</time>
-                        <span class="post-card-tag">PLAY</span>
-                    </div>
-                    <h2>Monitoring</h2>
-                    <p>Proving Grounds Play walkthrough.</p>
-                    <span class="post-card-more">Open</span>
-                </a>
-<a class="post-card" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-09-25-proving_grounds_play-photographer" target="_blank" rel="noopener">
-                    <div class="post-card-kicker">
-                        <time datetime="2023-09-25">2023-09-25</time>
-                        <span class="post-card-tag">PLAY</span>
-                    </div>
-                    <h2>Photographer</h2>
-                    <p>Proving Grounds Play walkthrough.</p>
-                    <span class="post-card-more">Open</span>
-                </a>
-<a class="post-card" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-09-23-proving_grounds_play-dawn" target="_blank" rel="noopener">
-                    <div class="post-card-kicker">
-                        <time datetime="2023-09-23">2023-09-23</time>
-                        <span class="post-card-tag">PLAY</span>
-                    </div>
-                    <h2>Dawn</h2>
-                    <p>Proving Grounds Play walkthrough.</p>
-                    <span class="post-card-more">Open</span>
-                </a>
-<a class="post-card" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-09-22-proving_grounds_play-amaterasu" target="_blank" rel="noopener">
-                    <div class="post-card-kicker">
-                        <time datetime="2023-09-22">2023-09-22</time>
-                        <span class="post-card-tag">PLAY</span>
-                    </div>
-                    <h2>Amaterasu</h2>
-                    <p>Proving Grounds Play walkthrough.</p>
-                    <span class="post-card-more">Open</span>
-                </a>
-<a class="post-card" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-09-22-proving_grounds_play-inclusiveness" target="_blank" rel="noopener">
-                    <div class="post-card-kicker">
-                        <time datetime="2023-09-22">2023-09-22</time>
-                        <span class="post-card-tag">PLAY</span>
-                    </div>
-                    <h2>Inclusiveness</h2>
-                    <p>Proving Grounds Play walkthrough.</p>
-                    <span class="post-card-more">Open</span>
-                </a>
-<a class="post-card" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-09-21-proving_grounds_play-vegeta1" target="_blank" rel="noopener">
-                    <div class="post-card-kicker">
-                        <time datetime="2023-09-21">2023-09-21</time>
-                        <span class="post-card-tag">PLAY</span>
-                    </div>
-                    <h2>Vegeta1</h2>
-                    <p>Proving Grounds Play walkthrough.</p>
-                    <span class="post-card-more">Open</span>
-                </a>
-<a class="post-card" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-09-20-proving_grounds_play-potato" target="_blank" rel="noopener">
-                    <div class="post-card-kicker">
-                        <time datetime="2023-09-20">2023-09-20</time>
-                        <span class="post-card-tag">PLAY</span>
-                    </div>
-                    <h2>Potato</h2>
-                    <p>Proving Grounds Play walkthrough.</p>
-                    <span class="post-card-more">Open</span>
-                </a>
-<a class="post-card" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-09-19-proving_grounds_play-seppuku" target="_blank" rel="noopener">
-                    <div class="post-card-kicker">
-                        <time datetime="2023-09-19">2023-09-19</time>
-                        <span class="post-card-tag">PLAY</span>
-                    </div>
-                    <h2>Seppuku</h2>
-                    <p>Proving Grounds Play walkthrough.</p>
-                    <span class="post-card-more">Open</span>
-                </a>
-<a class="post-card" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-09-17-proving_grounds_play-pyexp" target="_blank" rel="noopener">
-                    <div class="post-card-kicker">
-                        <time datetime="2023-09-17">2023-09-17</time>
-                        <span class="post-card-tag">PLAY</span>
-                    </div>
-                    <h2>PyExp</h2>
-                    <p>Proving Grounds Play walkthrough.</p>
-                    <span class="post-card-more">Open</span>
-                </a>
-<a class="post-card" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-09-17-proving_grounds_play-shakabrah" target="_blank" rel="noopener">
-                    <div class="post-card-kicker">
-                        <time datetime="2023-09-17">2023-09-17</time>
-                        <span class="post-card-tag">PLAY</span>
-                    </div>
-                    <h2>Shakabrah</h2>
-                    <p>Proving Grounds Play walkthrough.</p>
-                    <span class="post-card-more">Open</span>
-                </a>
-<a class="post-card" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-09-16-proving_grounds_play-funboxeasy" target="_blank" rel="noopener">
-                    <div class="post-card-kicker">
-                        <time datetime="2023-09-16">2023-09-16</time>
-                        <span class="post-card-tag">PLAY</span>
-                    </div>
-                    <h2>FunboxEasy</h2>
-                    <p>Proving Grounds Play walkthrough.</p>
-                    <span class="post-card-more">Open</span>
-                </a>
-<a class="post-card" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-09-15-proving_grounds_play-funboxeasyenum" target="_blank" rel="noopener">
-                    <div class="post-card-kicker">
-                        <time datetime="2023-09-15">2023-09-15</time>
-                        <span class="post-card-tag">PLAY</span>
-                    </div>
-                    <h2>FunboxEasyEnum</h2>
-                    <p>Proving Grounds Play walkthrough.</p>
-                    <span class="post-card-more">Open</span>
-                </a>
-<a class="post-card" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-09-14-proving_grounds_play-funboxrookie" target="_blank" rel="noopener">
-                    <div class="post-card-kicker">
-                        <time datetime="2023-09-14">2023-09-14</time>
-                        <span class="post-card-tag">PLAY</span>
-                    </div>
-                    <h2>FunboxRookie</h2>
-                    <p>Proving Grounds Play walkthrough.</p>
-                    <span class="post-card-more">Open</span>
-                </a>
-<a class="post-card" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-09-13-proving_grounds_play-solstice" target="_blank" rel="noopener">
-                    <div class="post-card-kicker">
-                        <time datetime="2023-09-13">2023-09-13</time>
-                        <span class="post-card-tag">PLAY</span>
-                    </div>
-                    <h2>Solstice</h2>
-                    <p>Proving Grounds Play walkthrough.</p>
-                    <span class="post-card-more">Open</span>
-                </a>
-<a class="post-card" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-09-12-proving_grounds_play-moneybox" target="_blank" rel="noopener">
-                    <div class="post-card-kicker">
-                        <time datetime="2023-09-12">2023-09-12</time>
-                        <span class="post-card-tag">PLAY</span>
-                    </div>
-                    <h2>Moneybox</h2>
-                    <p>Proving Grounds Play walkthrough.</p>
-                    <span class="post-card-more">Open</span>
-                </a>
-<a class="post-card" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-09-11-proving_grounds_play-sunsetnoontide" target="_blank" rel="noopener">
-                    <div class="post-card-kicker">
-                        <time datetime="2023-09-11">2023-09-11</time>
-                        <span class="post-card-tag">PLAY</span>
-                    </div>
-                    <h2>SunsetNoontide</h2>
-                    <p>Proving Grounds Play walkthrough.</p>
-                    <span class="post-card-more">Open</span>
-                </a>
-<a class="post-card" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-09-10-proving_grounds_play-driftingblues6" target="_blank" rel="noopener">
-                    <div class="post-card-kicker">
-                        <time datetime="2023-09-10">2023-09-10</time>
-                        <span class="post-card-tag">PLAY</span>
-                    </div>
-                    <h2>DriftingBlues6</h2>
-                    <p>Proving Grounds Play walkthrough.</p>
-                    <span class="post-card-more">Open</span>
-                </a>
-<a class="post-card" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-09-06-proving_grounds_play-dc-2" target="_blank" rel="noopener">
-                    <div class="post-card-kicker">
-                        <time datetime="2023-09-06">2023-09-06</time>
-                        <span class="post-card-tag">PLAY</span>
-                    </div>
-                    <h2>DC-2</h2>
-                    <p>Proving Grounds Play walkthrough.</p>
-                    <span class="post-card-more">Open</span>
-                </a>
-<a class="post-card" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-09-02-proving_grounds_play-dc-1" target="_blank" rel="noopener">
-                    <div class="post-card-kicker">
-                        <time datetime="2023-09-02">2023-09-02</time>
-                        <span class="post-card-tag">PLAY</span>
-                    </div>
-                    <h2>DC-1</h2>
-                    <p>Proving Grounds Play walkthrough.</p>
-                    <span class="post-card-more">Open</span>
-                </a>
-<a class="post-card" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-09-02-proving_grounds_play-evilbox-one" target="_blank" rel="noopener">
-                    <div class="post-card-kicker">
-                        <time datetime="2023-09-02">2023-09-02</time>
-                        <span class="post-card-tag">PLAY</span>
-                    </div>
-                    <h2>EvilBox-One</h2>
-                    <p>Proving Grounds Play walkthrough.</p>
-                    <span class="post-card-more">Open</span>
-                </a>
-<a class="post-card" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-09-02-proving_grounds_play-infosec.prep" target="_blank" rel="noopener">
-                    <div class="post-card-kicker">
-                        <time datetime="2023-09-02">2023-09-02</time>
-                        <span class="post-card-tag">PLAY</span>
-                    </div>
-                    <h2>Infosecprep</h2>
-                    <p>Proving Grounds Play walkthrough.</p>
-                    <span class="post-card-more">Open</span>
-                </a>
-<a class="post-card" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-08-29-proving_grounds_play-cybersploit1" target="_blank" rel="noopener">
-                    <div class="post-card-kicker">
-                        <time datetime="2023-08-29">2023-08-29</time>
-                        <span class="post-card-tag">PLAY</span>
-                    </div>
-                    <h2>CyberSploit1</h2>
-                    <p>Proving Grounds Play walkthrough.</p>
-                    <span class="post-card-more">Open</span>
-                </a>
-<a class="post-card" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-08-29-proving_grounds_play-sumo" target="_blank" rel="noopener">
-                    <div class="post-card-kicker">
-                        <time datetime="2023-08-29">2023-08-29</time>
-                        <span class="post-card-tag">PLAY</span>
-                    </div>
-                    <h2>Sumo</h2>
-                    <p>Proving Grounds Play walkthrough.</p>
-                    <span class="post-card-more">Open</span>
-                </a>
-<a class="post-card" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-08-28-proving_grounds_practice-internal" target="_blank" rel="noopener">
-                    <div class="post-card-kicker">
-                        <time datetime="2023-08-28">2023-08-28</time>
-                        <span class="post-card-tag">PRACTICE</span>
-                    </div>
-                    <h2>Internal</h2>
-                    <p>Proving Grounds Practice walkthrough.</p>
-                    <span class="post-card-more">Open</span>
-                </a>
-<a class="post-card" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-08-28-proving_grounds_practice-kevin" target="_blank" rel="noopener">
-                    <div class="post-card-kicker">
-                        <time datetime="2023-08-28">2023-08-28</time>
-                        <span class="post-card-tag">PRACTICE</span>
-                    </div>
-                    <h2>Kevin</h2>
-                    <p>Proving Grounds Practice walkthrough.</p>
-                    <span class="post-card-more">Open</span>
-                </a>
-<a class="post-card" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-08-27-proving_grounds_practice-helpdesk" target="_blank" rel="noopener">
-                    <div class="post-card-kicker">
-                        <time datetime="2023-08-27">2023-08-27</time>
-                        <span class="post-card-tag">PRACTICE</span>
-                    </div>
-                    <h2>Helpdesk</h2>
-                    <p>Proving Grounds Practice walkthrough.</p>
-                    <span class="post-card-more">Open</span>
-                </a>
-<a class="post-card" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-08-27-proving_grounds_practice-rubydome" target="_blank" rel="noopener">
-                    <div class="post-card-kicker">
-                        <time datetime="2023-08-27">2023-08-27</time>
-                        <span class="post-card-tag">PRACTICE</span>
-                    </div>
-                    <h2>RubyDome</h2>
-                    <p>Proving Grounds Practice walkthrough.</p>
-                    <span class="post-card-more">Open</span>
-                </a>
-<a class="post-card" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-08-27-proving_grounds_practice-twiggy" target="_blank" rel="noopener">
-                    <div class="post-card-kicker">
-                        <time datetime="2023-08-27">2023-08-27</time>
-                        <span class="post-card-tag">PRACTICE</span>
-                    </div>
-                    <h2>Twiggy</h2>
-                    <p>Proving Grounds Practice walkthrough.</p>
-                    <span class="post-card-more">Open</span>
-                </a>
-<a class="post-card" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-08-26-proving_grounds_practice-algernon" target="_blank" rel="noopener">
-                    <div class="post-card-kicker">
-                        <time datetime="2023-08-26">2023-08-26</time>
-                        <span class="post-card-tag">PRACTICE</span>
-                    </div>
-                    <h2>Algernon</h2>
-                    <p>Proving Grounds Practice walkthrough.</p>
-                    <span class="post-card-more">Open</span>
-                </a>
-<a class="post-card" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-08-26-proving_grounds_practice-exfiltrated" target="_blank" rel="noopener">
-                    <div class="post-card-kicker">
-                        <time datetime="2023-08-26">2023-08-26</time>
-                        <span class="post-card-tag">PRACTICE</span>
-                    </div>
-                    <h2>Exfiltrated</h2>
-                    <p>Proving Grounds Practice walkthrough.</p>
-                    <span class="post-card-more">Open</span>
-                </a>
-<a class="post-card" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-08-20-proving_grounds_practice-clamav" target="_blank" rel="noopener">
-                    <div class="post-card-kicker">
-                        <time datetime="2023-08-20">2023-08-20</time>
-                        <span class="post-card-tag">PRACTICE</span>
-                    </div>
-                    <h2>ClamAV</h2>
-                    <p>Proving Grounds Practice walkthrough.</p>
-                    <span class="post-card-more">Open</span>
-                </a>
-<a class="post-card" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-08-20-proving_grounds_practice-squid" target="_blank" rel="noopener">
-                    <div class="post-card-kicker">
-                        <time datetime="2023-08-20">2023-08-20</time>
-                        <span class="post-card-tag">PRACTICE</span>
-                    </div>
-                    <h2>Squid</h2>
-                    <p>Proving Grounds Practice walkthrough.</p>
-                    <span class="post-card-more">Open</span>
-                </a>
-<a class="post-card" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-08-18-proving_grounds_practice-hub" target="_blank" rel="noopener">
-                    <div class="post-card-kicker">
-                        <time datetime="2023-08-18">2023-08-18</time>
-                        <span class="post-card-tag">PRACTICE</span>
-                    </div>
-                    <h2>Hub</h2>
-                    <p>Proving Grounds Practice walkthrough.</p>
-                    <span class="post-card-more">Open</span>
-                </a>
-<a class="post-card" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-08-18-proving_grounds_practice-pebbles" target="_blank" rel="noopener">
-                    <div class="post-card-kicker">
-                        <time datetime="2023-08-18">2023-08-18</time>
-                        <span class="post-card-tag">PRACTICE</span>
-                    </div>
-                    <h2>Pebbles</h2>
-                    <p>Proving Grounds Practice walkthrough.</p>
-                    <span class="post-card-more">Open</span>
-                </a>
-<a class="post-card" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-08-16-proving_grounds_play-access" target="_blank" rel="noopener">
-                    <div class="post-card-kicker">
-                        <time datetime="2023-08-16">2023-08-16</time>
-                        <span class="post-card-tag">PLAY</span>
-                    </div>
-                    <h2>Access</h2>
-                    <p>Proving Grounds Play walkthrough.</p>
-                    <span class="post-card-more">Open</span>
-                </a>
-<a class="post-card" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-08-12-proving_grounds_practice-vault" target="_blank" rel="noopener">
-                    <div class="post-card-kicker">
-                        <time datetime="2023-08-12">2023-08-12</time>
-                        <span class="post-card-tag">PRACTICE</span>
-                    </div>
-                    <h2>Vault</h2>
-                    <p>Proving Grounds Practice walkthrough.</p>
-                    <span class="post-card-more">Open</span>
-                </a>
-<a class="post-card" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-07-29-proving_grounds_play-djinn3" target="_blank" rel="noopener">
-                    <div class="post-card-kicker">
-                        <time datetime="2023-07-29">2023-07-29</time>
-                        <span class="post-card-tag">PLAY</span>
-                    </div>
-                    <h2>Djinn3</h2>
-                    <p>Proving Grounds Play walkthrough.</p>
-                    <span class="post-card-more">Open</span>
-                </a>
-<a class="post-card" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-07-28-proving_grounds_play-sunset-midnight" target="_blank" rel="noopener">
-                    <div class="post-card-kicker">
-                        <time datetime="2023-07-28">2023-07-28</time>
-                        <span class="post-card-tag">PLAY</span>
-                    </div>
-                    <h2>SunsetMidnight</h2>
-                    <p>Proving Grounds Play walkthrough.</p>
-                    <span class="post-card-more">Open</span>
-                </a>
-<a class="post-card" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-07-23-proving_grounds_play-sar" target="_blank" rel="noopener">
-                    <div class="post-card-kicker">
-                        <time datetime="2023-07-23">2023-07-23</time>
-                        <span class="post-card-tag">PLAY</span>
-                    </div>
-                    <h2>Sar</h2>
-                    <p>Proving Grounds Play walkthrough.</p>
-                    <span class="post-card-more">Open</span>
-                </a>
-<a class="post-card" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-07-22-proving_grounds_play-sosimple" target="_blank" rel="noopener">
-                    <div class="post-card-kicker">
-                        <time datetime="2023-07-22">2023-07-22</time>
-                        <span class="post-card-tag">PLAY</span>
-                    </div>
-                    <h2>SoSimple</h2>
-                    <p>Proving Grounds Play walkthrough.</p>
-                    <span class="post-card-more">Open</span>
-                </a>
-<a class="post-card" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-07-18-proving_grounds_play-election1" target="_blank" rel="noopener">
-                    <div class="post-card-kicker">
-                        <time datetime="2023-07-18">2023-07-18</time>
-                        <span class="post-card-tag">PLAY</span>
-                    </div>
-                    <h2>Election1</h2>
-                    <p>Proving Grounds Play walkthrough.</p>
-                    <span class="post-card-more">Open</span>
-                </a>
-<a class="post-card" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-07-15-proving_grounds_play-icmp" target="_blank" rel="noopener">
-                    <div class="post-card-kicker">
-                        <time datetime="2023-07-15">2023-07-15</time>
-                        <span class="post-card-tag">PLAY</span>
-                    </div>
-                    <h2>ICMP</h2>
-                    <p>Proving Grounds Play walkthrough.</p>
-                    <span class="post-card-more">Open</span>
-                </a>
-<a class="post-card" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-07-07-proving_grounds_play-onsystemshelldredd" target="_blank" rel="noopener">
-                    <div class="post-card-kicker">
-                        <time datetime="2023-07-07">2023-07-07</time>
-                        <span class="post-card-tag">PLAY</span>
-                    </div>
-                    <h2>OnSystemShellDredd</h2>
-                    <p>Proving Grounds Play walkthrough.</p>
-                    <span class="post-card-more">Open</span>
-                </a>
+        <div class="ctf-toolbar">
+            <div class="ctf-filters" role="group" aria-label="Filter by track">
+                <button type="button" class="ctf-chip is-on" data-filter="all">All</button>
+                <button type="button" class="ctf-chip" data-filter="play">Play</button>
+                <button type="button" class="ctf-chip" data-filter="practice">Practice</button>
+            </div>
+            <label class="ctf-search">
+                <span class="visually-hidden">Filter boxes</span>
+                <input type="search" id="ctf-q" placeholder="Filter by name" autocomplete="off">
+            </label>
         </div>
+
+        <section class="ctf-year" data-year="2024">
+            <h2 class="ctf-year-label">2024 <span>10</span></h2>
+            <div class="ctf-log">
+            <a class="ctf-row" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2024-06-20-proving_grounds_practice_sybaris" target="_blank" rel="noopener" data-track="practice" data-name="sybaris"><span class="ctf-row-date"><time datetime="2024-06-20">06-20</time></span><span class="ctf-row-name">Sybaris</span><span class="ctf-row-track ctf-track-practice">PRACTICE</span><span class="ctf-row-go" aria-hidden="true">↗</span></a>
+            <a class="ctf-row" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2024-05-20-proving_grounds_practice_potfish" target="_blank" rel="noopener" data-track="practice" data-name="potfish"><span class="ctf-row-date"><time datetime="2024-05-20">05-20</time></span><span class="ctf-row-name">Potfish</span><span class="ctf-row-track ctf-track-practice">PRACTICE</span><span class="ctf-row-go" aria-hidden="true">↗</span></a>
+            <a class="ctf-row" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2024-04-28-proving_grounds_practice_zenphoto" target="_blank" rel="noopener" data-track="practice" data-name="zenphoto"><span class="ctf-row-date"><time datetime="2024-04-28">04-28</time></span><span class="ctf-row-name">ZenPhoto</span><span class="ctf-row-track ctf-track-practice">PRACTICE</span><span class="ctf-row-go" aria-hidden="true">↗</span></a>
+            <a class="ctf-row" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2024-04-12-proving_grounds_practice_peppo" target="_blank" rel="noopener" data-track="practice" data-name="peppo"><span class="ctf-row-date"><time datetime="2024-04-12">04-12</time></span><span class="ctf-row-name">Peppo</span><span class="ctf-row-track ctf-track-practice">PRACTICE</span><span class="ctf-row-go" aria-hidden="true">↗</span></a>
+            <a class="ctf-row" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2024-03-27-proving_grounds_practice_hetemit" target="_blank" rel="noopener" data-track="practice" data-name="hetemit"><span class="ctf-row-date"><time datetime="2024-03-27">03-27</time></span><span class="ctf-row-name">Hetemit</span><span class="ctf-row-track ctf-track-practice">PRACTICE</span><span class="ctf-row-go" aria-hidden="true">↗</span></a>
+            <a class="ctf-row" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2024-03-07-proving_grounds_practice_zino" target="_blank" rel="noopener" data-track="practice" data-name="zino"><span class="ctf-row-date"><time datetime="2024-03-07">03-07</time></span><span class="ctf-row-name">Zino</span><span class="ctf-row-track ctf-track-practice">PRACTICE</span><span class="ctf-row-go" aria-hidden="true">↗</span></a>
+            <a class="ctf-row" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2024-02-25-proving_grounds_practice_hunit" target="_blank" rel="noopener" data-track="practice" data-name="hunit"><span class="ctf-row-date"><time datetime="2024-02-25">02-25</time></span><span class="ctf-row-name">Hunit</span><span class="ctf-row-track ctf-track-practice">PRACTICE</span><span class="ctf-row-go" aria-hidden="true">↗</span></a>
+            <a class="ctf-row" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2024-02-08-proving_grounds_practice_dibble" target="_blank" rel="noopener" data-track="practice" data-name="dibble"><span class="ctf-row-date"><time datetime="2024-02-08">02-08</time></span><span class="ctf-row-name">Dibble</span><span class="ctf-row-track ctf-track-practice">PRACTICE</span><span class="ctf-row-go" aria-hidden="true">↗</span></a>
+            <a class="ctf-row" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2024-01-15-proving_grounds_practice_banzai" target="_blank" rel="noopener" data-track="practice" data-name="banzai"><span class="ctf-row-date"><time datetime="2024-01-15">01-15</time></span><span class="ctf-row-name">Banzai</span><span class="ctf-row-track ctf-track-practice">PRACTICE</span><span class="ctf-row-go" aria-hidden="true">↗</span></a>
+            <a class="ctf-row" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2024-01-05-proving_grounds_practice_nibbles" target="_blank" rel="noopener" data-track="practice" data-name="nibbles"><span class="ctf-row-date"><time datetime="2024-01-05">01-05</time></span><span class="ctf-row-name">Nibbles</span><span class="ctf-row-track ctf-track-practice">PRACTICE</span><span class="ctf-row-go" aria-hidden="true">↗</span></a>
+            </div>
+        </section>
+        <section class="ctf-year" data-year="2023">
+            <h2 class="ctf-year-label">2023 <span>66</span></h2>
+            <div class="ctf-log">
+            <a class="ctf-row" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-12-30-proving_grounds_practice_fail" target="_blank" rel="noopener" data-track="practice" data-name="fail"><span class="ctf-row-date"><time datetime="2023-12-30">12-30</time></span><span class="ctf-row-name">Fail</span><span class="ctf-row-track ctf-track-practice">PRACTICE</span><span class="ctf-row-go" aria-hidden="true">↗</span></a>
+            <a class="ctf-row" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-10-21-proving_grounds_practice-wombo" target="_blank" rel="noopener" data-track="practice" data-name="wombo"><span class="ctf-row-date"><time datetime="2023-10-21">10-21</time></span><span class="ctf-row-name">Wombo</span><span class="ctf-row-track ctf-track-practice">PRACTICE</span><span class="ctf-row-go" aria-hidden="true">↗</span></a>
+            <a class="ctf-row" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-10-19-proving_grounds_practice-payday" target="_blank" rel="noopener" data-track="play" data-name="payday"><span class="ctf-row-date"><time datetime="2023-10-19">10-19</time></span><span class="ctf-row-name">Payday</span><span class="ctf-row-track ctf-track-play">PLAY</span><span class="ctf-row-go" aria-hidden="true">↗</span></a>
+            <a class="ctf-row" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-10-16-proving_grounds_practice-hawat" target="_blank" rel="noopener" data-track="play" data-name="hawat"><span class="ctf-row-date"><time datetime="2023-10-16">10-16</time></span><span class="ctf-row-name">Hawat</span><span class="ctf-row-track ctf-track-play">PLAY</span><span class="ctf-row-go" aria-hidden="true">↗</span></a>
+            <a class="ctf-row" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-10-15-proving_grounds_practice-glpi" target="_blank" rel="noopener" data-track="play" data-name="glpi"><span class="ctf-row-date"><time datetime="2023-10-15">10-15</time></span><span class="ctf-row-name">GLPI</span><span class="ctf-row-track ctf-track-play">PLAY</span><span class="ctf-row-go" aria-hidden="true">↗</span></a>
+            <a class="ctf-row" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-10-14-proving_grounds_practice-fractal" target="_blank" rel="noopener" data-track="play" data-name="fractal"><span class="ctf-row-date"><time datetime="2023-10-14">10-14</time></span><span class="ctf-row-name">Fractal</span><span class="ctf-row-track ctf-track-play">PLAY</span><span class="ctf-row-go" aria-hidden="true">↗</span></a>
+            <a class="ctf-row" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-10-09-proving_grounds_practice-muddy" target="_blank" rel="noopener" data-track="play" data-name="muddy"><span class="ctf-row-date"><time datetime="2023-10-09">10-09</time></span><span class="ctf-row-name">Muddy</span><span class="ctf-row-track ctf-track-play">PLAY</span><span class="ctf-row-go" aria-hidden="true">↗</span></a>
+            <a class="ctf-row" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-10-08-proving_grounds_practice-wheels" target="_blank" rel="noopener" data-track="play" data-name="wheels"><span class="ctf-row-date"><time datetime="2023-10-08">10-08</time></span><span class="ctf-row-name">Wheels</span><span class="ctf-row-track ctf-track-play">PLAY</span><span class="ctf-row-go" aria-hidden="true">↗</span></a>
+            <a class="ctf-row" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-10-07-proving_grounds_practice-levram" target="_blank" rel="noopener" data-track="play" data-name="levram"><span class="ctf-row-date"><time datetime="2023-10-07">10-07</time></span><span class="ctf-row-name">Levram</span><span class="ctf-row-track ctf-track-play">PLAY</span><span class="ctf-row-go" aria-hidden="true">↗</span></a>
+            <a class="ctf-row" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-10-06-proving_grounds_practice-flimsy" target="_blank" rel="noopener" data-track="play" data-name="flimsy"><span class="ctf-row-date"><time datetime="2023-10-06">10-06</time></span><span class="ctf-row-name">Flimsy</span><span class="ctf-row-track ctf-track-play">PLAY</span><span class="ctf-row-go" aria-hidden="true">↗</span></a>
+            <a class="ctf-row" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-10-05-proving_grounds_practice-astronaut" target="_blank" rel="noopener" data-track="play" data-name="astronaut"><span class="ctf-row-date"><time datetime="2023-10-05">10-05</time></span><span class="ctf-row-name">Astronaut</span><span class="ctf-row-track ctf-track-play">PLAY</span><span class="ctf-row-go" aria-hidden="true">↗</span></a>
+            <a class="ctf-row" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-10-05-proving_grounds_practice-bratarina" target="_blank" rel="noopener" data-track="play" data-name="bratarina"><span class="ctf-row-date"><time datetime="2023-10-05">10-05</time></span><span class="ctf-row-name">Bratarina</span><span class="ctf-row-track ctf-track-play">PLAY</span><span class="ctf-row-go" aria-hidden="true">↗</span></a>
+            <a class="ctf-row" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-10-04-proving_grounds_practice-codo" target="_blank" rel="noopener" data-track="play" data-name="codo"><span class="ctf-row-date"><time datetime="2023-10-04">10-04</time></span><span class="ctf-row-name">Codo</span><span class="ctf-row-track ctf-track-play">PLAY</span><span class="ctf-row-go" aria-hidden="true">↗</span></a>
+            <a class="ctf-row" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-10-03-proving_grounds_practice-fanatastic" target="_blank" rel="noopener" data-track="practice" data-name="fanatastic"><span class="ctf-row-date"><time datetime="2023-10-03">10-03</time></span><span class="ctf-row-name">Fanatastic</span><span class="ctf-row-track ctf-track-practice">PRACTICE</span><span class="ctf-row-go" aria-hidden="true">↗</span></a>
+            <a class="ctf-row" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-10-02-proving_grounds_play-btrsys2.1" target="_blank" rel="noopener" data-track="play" data-name="btrsys2.1"><span class="ctf-row-date"><time datetime="2023-10-02">10-02</time></span><span class="ctf-row-name">BTRSys2.1</span><span class="ctf-row-track ctf-track-play">PLAY</span><span class="ctf-row-go" aria-hidden="true">↗</span></a>
+            <a class="ctf-row" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-10-02-proving_grounds_play-stapler" target="_blank" rel="noopener" data-track="play" data-name="stapler"><span class="ctf-row-date"><time datetime="2023-10-02">10-02</time></span><span class="ctf-row-name">Stapler</span><span class="ctf-row-track ctf-track-play">PLAY</span><span class="ctf-row-go" aria-hidden="true">↗</span></a>
+            <a class="ctf-row" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-10-01-proving_grounds_play-empire-breakout" target="_blank" rel="noopener" data-track="play" data-name="empire-breakout"><span class="ctf-row-date"><time datetime="2023-10-01">10-01</time></span><span class="ctf-row-name">Empire-breakout</span><span class="ctf-row-track ctf-track-play">PLAY</span><span class="ctf-row-go" aria-hidden="true">↗</span></a>
+            <a class="ctf-row" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-10-01-proving_grounds_play-sunsetdecoy" target="_blank" rel="noopener" data-track="play" data-name="sunsetdecoy"><span class="ctf-row-date"><time datetime="2023-10-01">10-01</time></span><span class="ctf-row-name">SunsetDecoy</span><span class="ctf-row-track ctf-track-play">PLAY</span><span class="ctf-row-go" aria-hidden="true">↗</span></a>
+            <a class="ctf-row" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-09-30-proving_grounds_play-bbscute" target="_blank" rel="noopener" data-track="play" data-name="bbscute"><span class="ctf-row-date"><time datetime="2023-09-30">09-30</time></span><span class="ctf-row-name">BBSCute</span><span class="ctf-row-track ctf-track-play">PLAY</span><span class="ctf-row-go" aria-hidden="true">↗</span></a>
+            <a class="ctf-row" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-09-30-proving_grounds_play-ha-natraj" target="_blank" rel="noopener" data-track="play" data-name="ha-natraj"><span class="ctf-row-date"><time datetime="2023-09-30">09-30</time></span><span class="ctf-row-name">Ha-natraj</span><span class="ctf-row-track ctf-track-play">PLAY</span><span class="ctf-row-go" aria-hidden="true">↗</span></a>
+            <a class="ctf-row" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-09-29-proving_grounds_play-gaara" target="_blank" rel="noopener" data-track="play" data-name="gaara"><span class="ctf-row-date"><time datetime="2023-09-29">09-29</time></span><span class="ctf-row-name">Gaara</span><span class="ctf-row-track ctf-track-play">PLAY</span><span class="ctf-row-go" aria-hidden="true">↗</span></a>
+            <a class="ctf-row" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-09-28-proving_grounds_play-katana" target="_blank" rel="noopener" data-track="play" data-name="katana"><span class="ctf-row-date"><time datetime="2023-09-28">09-28</time></span><span class="ctf-row-name">Katana</span><span class="ctf-row-track ctf-track-play">PLAY</span><span class="ctf-row-go" aria-hidden="true">↗</span></a>
+            <a class="ctf-row" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-09-27-proving_grounds_play-lampiao" target="_blank" rel="noopener" data-track="play" data-name="lampiao"><span class="ctf-row-date"><time datetime="2023-09-27">09-27</time></span><span class="ctf-row-name">Lampiao</span><span class="ctf-row-track ctf-track-play">PLAY</span><span class="ctf-row-go" aria-hidden="true">↗</span></a>
+            <a class="ctf-row" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-09-25-proving_grounds_play-monitoring" target="_blank" rel="noopener" data-track="play" data-name="monitoring"><span class="ctf-row-date"><time datetime="2023-09-25">09-25</time></span><span class="ctf-row-name">Monitoring</span><span class="ctf-row-track ctf-track-play">PLAY</span><span class="ctf-row-go" aria-hidden="true">↗</span></a>
+            <a class="ctf-row" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-09-25-proving_grounds_play-photographer" target="_blank" rel="noopener" data-track="play" data-name="photographer"><span class="ctf-row-date"><time datetime="2023-09-25">09-25</time></span><span class="ctf-row-name">Photographer</span><span class="ctf-row-track ctf-track-play">PLAY</span><span class="ctf-row-go" aria-hidden="true">↗</span></a>
+            <a class="ctf-row" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-09-23-proving_grounds_play-dawn" target="_blank" rel="noopener" data-track="play" data-name="dawn"><span class="ctf-row-date"><time datetime="2023-09-23">09-23</time></span><span class="ctf-row-name">Dawn</span><span class="ctf-row-track ctf-track-play">PLAY</span><span class="ctf-row-go" aria-hidden="true">↗</span></a>
+            <a class="ctf-row" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-09-22-proving_grounds_play-amaterasu" target="_blank" rel="noopener" data-track="play" data-name="amaterasu"><span class="ctf-row-date"><time datetime="2023-09-22">09-22</time></span><span class="ctf-row-name">Amaterasu</span><span class="ctf-row-track ctf-track-play">PLAY</span><span class="ctf-row-go" aria-hidden="true">↗</span></a>
+            <a class="ctf-row" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-09-22-proving_grounds_play-inclusiveness" target="_blank" rel="noopener" data-track="play" data-name="inclusiveness"><span class="ctf-row-date"><time datetime="2023-09-22">09-22</time></span><span class="ctf-row-name">Inclusiveness</span><span class="ctf-row-track ctf-track-play">PLAY</span><span class="ctf-row-go" aria-hidden="true">↗</span></a>
+            <a class="ctf-row" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-09-21-proving_grounds_play-vegeta1" target="_blank" rel="noopener" data-track="play" data-name="vegeta1"><span class="ctf-row-date"><time datetime="2023-09-21">09-21</time></span><span class="ctf-row-name">Vegeta1</span><span class="ctf-row-track ctf-track-play">PLAY</span><span class="ctf-row-go" aria-hidden="true">↗</span></a>
+            <a class="ctf-row" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-09-20-proving_grounds_play-potato" target="_blank" rel="noopener" data-track="play" data-name="potato"><span class="ctf-row-date"><time datetime="2023-09-20">09-20</time></span><span class="ctf-row-name">Potato</span><span class="ctf-row-track ctf-track-play">PLAY</span><span class="ctf-row-go" aria-hidden="true">↗</span></a>
+            <a class="ctf-row" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-09-19-proving_grounds_play-seppuku" target="_blank" rel="noopener" data-track="play" data-name="seppuku"><span class="ctf-row-date"><time datetime="2023-09-19">09-19</time></span><span class="ctf-row-name">Seppuku</span><span class="ctf-row-track ctf-track-play">PLAY</span><span class="ctf-row-go" aria-hidden="true">↗</span></a>
+            <a class="ctf-row" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-09-17-proving_grounds_play-pyexp" target="_blank" rel="noopener" data-track="play" data-name="pyexp"><span class="ctf-row-date"><time datetime="2023-09-17">09-17</time></span><span class="ctf-row-name">PyExp</span><span class="ctf-row-track ctf-track-play">PLAY</span><span class="ctf-row-go" aria-hidden="true">↗</span></a>
+            <a class="ctf-row" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-09-17-proving_grounds_play-shakabrah" target="_blank" rel="noopener" data-track="play" data-name="shakabrah"><span class="ctf-row-date"><time datetime="2023-09-17">09-17</time></span><span class="ctf-row-name">Shakabrah</span><span class="ctf-row-track ctf-track-play">PLAY</span><span class="ctf-row-go" aria-hidden="true">↗</span></a>
+            <a class="ctf-row" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-09-16-proving_grounds_play-funboxeasy" target="_blank" rel="noopener" data-track="play" data-name="funboxeasy"><span class="ctf-row-date"><time datetime="2023-09-16">09-16</time></span><span class="ctf-row-name">FunboxEasy</span><span class="ctf-row-track ctf-track-play">PLAY</span><span class="ctf-row-go" aria-hidden="true">↗</span></a>
+            <a class="ctf-row" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-09-15-proving_grounds_play-funboxeasyenum" target="_blank" rel="noopener" data-track="play" data-name="funboxeasyenum"><span class="ctf-row-date"><time datetime="2023-09-15">09-15</time></span><span class="ctf-row-name">FunboxEasyEnum</span><span class="ctf-row-track ctf-track-play">PLAY</span><span class="ctf-row-go" aria-hidden="true">↗</span></a>
+            <a class="ctf-row" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-09-14-proving_grounds_play-funboxrookie" target="_blank" rel="noopener" data-track="play" data-name="funboxrookie"><span class="ctf-row-date"><time datetime="2023-09-14">09-14</time></span><span class="ctf-row-name">FunboxRookie</span><span class="ctf-row-track ctf-track-play">PLAY</span><span class="ctf-row-go" aria-hidden="true">↗</span></a>
+            <a class="ctf-row" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-09-13-proving_grounds_play-solstice" target="_blank" rel="noopener" data-track="play" data-name="solstice"><span class="ctf-row-date"><time datetime="2023-09-13">09-13</time></span><span class="ctf-row-name">Solstice</span><span class="ctf-row-track ctf-track-play">PLAY</span><span class="ctf-row-go" aria-hidden="true">↗</span></a>
+            <a class="ctf-row" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-09-12-proving_grounds_play-moneybox" target="_blank" rel="noopener" data-track="play" data-name="moneybox"><span class="ctf-row-date"><time datetime="2023-09-12">09-12</time></span><span class="ctf-row-name">Moneybox</span><span class="ctf-row-track ctf-track-play">PLAY</span><span class="ctf-row-go" aria-hidden="true">↗</span></a>
+            <a class="ctf-row" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-09-11-proving_grounds_play-sunsetnoontide" target="_blank" rel="noopener" data-track="play" data-name="sunsetnoontide"><span class="ctf-row-date"><time datetime="2023-09-11">09-11</time></span><span class="ctf-row-name">SunsetNoontide</span><span class="ctf-row-track ctf-track-play">PLAY</span><span class="ctf-row-go" aria-hidden="true">↗</span></a>
+            <a class="ctf-row" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-09-10-proving_grounds_play-driftingblues6" target="_blank" rel="noopener" data-track="play" data-name="driftingblues6"><span class="ctf-row-date"><time datetime="2023-09-10">09-10</time></span><span class="ctf-row-name">DriftingBlues6</span><span class="ctf-row-track ctf-track-play">PLAY</span><span class="ctf-row-go" aria-hidden="true">↗</span></a>
+            <a class="ctf-row" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-09-06-proving_grounds_play-dc-2" target="_blank" rel="noopener" data-track="play" data-name="dc-2"><span class="ctf-row-date"><time datetime="2023-09-06">09-06</time></span><span class="ctf-row-name">DC-2</span><span class="ctf-row-track ctf-track-play">PLAY</span><span class="ctf-row-go" aria-hidden="true">↗</span></a>
+            <a class="ctf-row" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-09-02-proving_grounds_play-dc-1" target="_blank" rel="noopener" data-track="play" data-name="dc-1"><span class="ctf-row-date"><time datetime="2023-09-02">09-02</time></span><span class="ctf-row-name">DC-1</span><span class="ctf-row-track ctf-track-play">PLAY</span><span class="ctf-row-go" aria-hidden="true">↗</span></a>
+            <a class="ctf-row" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-09-02-proving_grounds_play-evilbox-one" target="_blank" rel="noopener" data-track="play" data-name="evilbox-one"><span class="ctf-row-date"><time datetime="2023-09-02">09-02</time></span><span class="ctf-row-name">EvilBox-One</span><span class="ctf-row-track ctf-track-play">PLAY</span><span class="ctf-row-go" aria-hidden="true">↗</span></a>
+            <a class="ctf-row" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-09-02-proving_grounds_play-infosec.prep" target="_blank" rel="noopener" data-track="play" data-name="infosecprep"><span class="ctf-row-date"><time datetime="2023-09-02">09-02</time></span><span class="ctf-row-name">Infosecprep</span><span class="ctf-row-track ctf-track-play">PLAY</span><span class="ctf-row-go" aria-hidden="true">↗</span></a>
+            <a class="ctf-row" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-08-29-proving_grounds_play-cybersploit1" target="_blank" rel="noopener" data-track="play" data-name="cybersploit1"><span class="ctf-row-date"><time datetime="2023-08-29">08-29</time></span><span class="ctf-row-name">CyberSploit1</span><span class="ctf-row-track ctf-track-play">PLAY</span><span class="ctf-row-go" aria-hidden="true">↗</span></a>
+            <a class="ctf-row" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-08-29-proving_grounds_play-sumo" target="_blank" rel="noopener" data-track="play" data-name="sumo"><span class="ctf-row-date"><time datetime="2023-08-29">08-29</time></span><span class="ctf-row-name">Sumo</span><span class="ctf-row-track ctf-track-play">PLAY</span><span class="ctf-row-go" aria-hidden="true">↗</span></a>
+            <a class="ctf-row" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-08-28-proving_grounds_practice-internal" target="_blank" rel="noopener" data-track="practice" data-name="internal"><span class="ctf-row-date"><time datetime="2023-08-28">08-28</time></span><span class="ctf-row-name">Internal</span><span class="ctf-row-track ctf-track-practice">PRACTICE</span><span class="ctf-row-go" aria-hidden="true">↗</span></a>
+            <a class="ctf-row" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-08-28-proving_grounds_practice-kevin" target="_blank" rel="noopener" data-track="practice" data-name="kevin"><span class="ctf-row-date"><time datetime="2023-08-28">08-28</time></span><span class="ctf-row-name">Kevin</span><span class="ctf-row-track ctf-track-practice">PRACTICE</span><span class="ctf-row-go" aria-hidden="true">↗</span></a>
+            <a class="ctf-row" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-08-27-proving_grounds_practice-helpdesk" target="_blank" rel="noopener" data-track="practice" data-name="helpdesk"><span class="ctf-row-date"><time datetime="2023-08-27">08-27</time></span><span class="ctf-row-name">Helpdesk</span><span class="ctf-row-track ctf-track-practice">PRACTICE</span><span class="ctf-row-go" aria-hidden="true">↗</span></a>
+            <a class="ctf-row" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-08-27-proving_grounds_practice-rubydome" target="_blank" rel="noopener" data-track="practice" data-name="rubydome"><span class="ctf-row-date"><time datetime="2023-08-27">08-27</time></span><span class="ctf-row-name">RubyDome</span><span class="ctf-row-track ctf-track-practice">PRACTICE</span><span class="ctf-row-go" aria-hidden="true">↗</span></a>
+            <a class="ctf-row" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-08-27-proving_grounds_practice-twiggy" target="_blank" rel="noopener" data-track="practice" data-name="twiggy"><span class="ctf-row-date"><time datetime="2023-08-27">08-27</time></span><span class="ctf-row-name">Twiggy</span><span class="ctf-row-track ctf-track-practice">PRACTICE</span><span class="ctf-row-go" aria-hidden="true">↗</span></a>
+            <a class="ctf-row" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-08-26-proving_grounds_practice-algernon" target="_blank" rel="noopener" data-track="practice" data-name="algernon"><span class="ctf-row-date"><time datetime="2023-08-26">08-26</time></span><span class="ctf-row-name">Algernon</span><span class="ctf-row-track ctf-track-practice">PRACTICE</span><span class="ctf-row-go" aria-hidden="true">↗</span></a>
+            <a class="ctf-row" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-08-26-proving_grounds_practice-exfiltrated" target="_blank" rel="noopener" data-track="practice" data-name="exfiltrated"><span class="ctf-row-date"><time datetime="2023-08-26">08-26</time></span><span class="ctf-row-name">Exfiltrated</span><span class="ctf-row-track ctf-track-practice">PRACTICE</span><span class="ctf-row-go" aria-hidden="true">↗</span></a>
+            <a class="ctf-row" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-08-20-proving_grounds_practice-clamav" target="_blank" rel="noopener" data-track="practice" data-name="clamav"><span class="ctf-row-date"><time datetime="2023-08-20">08-20</time></span><span class="ctf-row-name">ClamAV</span><span class="ctf-row-track ctf-track-practice">PRACTICE</span><span class="ctf-row-go" aria-hidden="true">↗</span></a>
+            <a class="ctf-row" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-08-20-proving_grounds_practice-squid" target="_blank" rel="noopener" data-track="practice" data-name="squid"><span class="ctf-row-date"><time datetime="2023-08-20">08-20</time></span><span class="ctf-row-name">Squid</span><span class="ctf-row-track ctf-track-practice">PRACTICE</span><span class="ctf-row-go" aria-hidden="true">↗</span></a>
+            <a class="ctf-row" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-08-18-proving_grounds_practice-hub" target="_blank" rel="noopener" data-track="practice" data-name="hub"><span class="ctf-row-date"><time datetime="2023-08-18">08-18</time></span><span class="ctf-row-name">Hub</span><span class="ctf-row-track ctf-track-practice">PRACTICE</span><span class="ctf-row-go" aria-hidden="true">↗</span></a>
+            <a class="ctf-row" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-08-18-proving_grounds_practice-pebbles" target="_blank" rel="noopener" data-track="practice" data-name="pebbles"><span class="ctf-row-date"><time datetime="2023-08-18">08-18</time></span><span class="ctf-row-name">Pebbles</span><span class="ctf-row-track ctf-track-practice">PRACTICE</span><span class="ctf-row-go" aria-hidden="true">↗</span></a>
+            <a class="ctf-row" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-08-16-proving_grounds_play-access" target="_blank" rel="noopener" data-track="play" data-name="access"><span class="ctf-row-date"><time datetime="2023-08-16">08-16</time></span><span class="ctf-row-name">Access</span><span class="ctf-row-track ctf-track-play">PLAY</span><span class="ctf-row-go" aria-hidden="true">↗</span></a>
+            <a class="ctf-row" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-08-12-proving_grounds_practice-vault" target="_blank" rel="noopener" data-track="practice" data-name="vault"><span class="ctf-row-date"><time datetime="2023-08-12">08-12</time></span><span class="ctf-row-name">Vault</span><span class="ctf-row-track ctf-track-practice">PRACTICE</span><span class="ctf-row-go" aria-hidden="true">↗</span></a>
+            <a class="ctf-row" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-07-29-proving_grounds_play-djinn3" target="_blank" rel="noopener" data-track="play" data-name="djinn3"><span class="ctf-row-date"><time datetime="2023-07-29">07-29</time></span><span class="ctf-row-name">Djinn3</span><span class="ctf-row-track ctf-track-play">PLAY</span><span class="ctf-row-go" aria-hidden="true">↗</span></a>
+            <a class="ctf-row" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-07-28-proving_grounds_play-sunset-midnight" target="_blank" rel="noopener" data-track="play" data-name="sunsetmidnight"><span class="ctf-row-date"><time datetime="2023-07-28">07-28</time></span><span class="ctf-row-name">SunsetMidnight</span><span class="ctf-row-track ctf-track-play">PLAY</span><span class="ctf-row-go" aria-hidden="true">↗</span></a>
+            <a class="ctf-row" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-07-23-proving_grounds_play-sar" target="_blank" rel="noopener" data-track="play" data-name="sar"><span class="ctf-row-date"><time datetime="2023-07-23">07-23</time></span><span class="ctf-row-name">Sar</span><span class="ctf-row-track ctf-track-play">PLAY</span><span class="ctf-row-go" aria-hidden="true">↗</span></a>
+            <a class="ctf-row" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-07-22-proving_grounds_play-sosimple" target="_blank" rel="noopener" data-track="play" data-name="sosimple"><span class="ctf-row-date"><time datetime="2023-07-22">07-22</time></span><span class="ctf-row-name">SoSimple</span><span class="ctf-row-track ctf-track-play">PLAY</span><span class="ctf-row-go" aria-hidden="true">↗</span></a>
+            <a class="ctf-row" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-07-18-proving_grounds_play-election1" target="_blank" rel="noopener" data-track="play" data-name="election1"><span class="ctf-row-date"><time datetime="2023-07-18">07-18</time></span><span class="ctf-row-name">Election1</span><span class="ctf-row-track ctf-track-play">PLAY</span><span class="ctf-row-go" aria-hidden="true">↗</span></a>
+            <a class="ctf-row" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-07-15-proving_grounds_play-icmp" target="_blank" rel="noopener" data-track="play" data-name="icmp"><span class="ctf-row-date"><time datetime="2023-07-15">07-15</time></span><span class="ctf-row-name">ICMP</span><span class="ctf-row-track ctf-track-play">PLAY</span><span class="ctf-row-go" aria-hidden="true">↗</span></a>
+            <a class="ctf-row" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2023-07-07-proving_grounds_play-onsystemshelldredd" target="_blank" rel="noopener" data-track="play" data-name="onsystemshelldredd"><span class="ctf-row-date"><time datetime="2023-07-07">07-07</time></span><span class="ctf-row-name">OnSystemShellDredd</span><span class="ctf-row-track ctf-track-play">PLAY</span><span class="ctf-row-go" aria-hidden="true">↗</span></a>
+            </div>
+        </section>
+
+        <p class="ctf-gitbook">
+            Source:
+            <a href="https://thevillagehacker-security.gitbook.io/ctf-writeups" target="_blank" rel="noopener">GitBook</a>
+        </p>
 
         <footer class="landing-footer archive-footer">
             <span class="footer-left">© <span id="year"></span> thevillagehacker</span>
@@ -759,5 +179,6 @@
     </div>
 
     <script src="/assets/js/site.js" defer></script>
+    <script src="/assets/js/ctf.js" defer></script>
 </body>
 </html>

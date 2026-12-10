@@ -10,6 +10,10 @@ published: 2023-03-25
 slug: cms-cognito-localstorage-authz
 severity: high
 target: MNC CMS // Cognito // Content Publishing
+kind: original
+finding: localStorage role trust
+impact: Privilege escalation to publisher
+tags: authz, cognito, cms
 ---
 
 ## Summary

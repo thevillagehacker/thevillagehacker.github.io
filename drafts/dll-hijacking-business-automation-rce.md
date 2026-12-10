@@ -10,6 +10,10 @@ published: 2022-12-15
 slug: dll-hijacking-business-automation-rce
 severity: high
 target: Windows Desktop // Business Automation Client
+kind: original
+finding: DLL search-order hijacking
+impact: Local code execution
+tags: windows, rce, dll
 ---
 
 ## Summary

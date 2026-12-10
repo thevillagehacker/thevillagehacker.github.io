@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>thevillagehacker</title>
+    <link>https://thevillagehacker.com/</link>
+    <description>Vulnerability research notes from Naveen Jagadeesan.</description>
+    <language>en</language>
+    <item>
+      <title>Ni8mare: Unauthenticated File Read in n8n Form Workflows</title>
+      <link>https://thevillagehacker.com/posts/ni8mare-n8n-unauth-rce.html</link>
+      <guid>https://thevillagehacker.com/posts/ni8mare-n8n-unauth-rce.html</guid>
+      <pubDate>2026-04-17</pubDate>
+      <description>Breakdown of CVE-2026-21858. A content-type mix-up in n8n form workflows lets an unauthenticated caller choose which file the server reads. Fixed in 1.121.0.</description>
+    </item>
+    <item>
+      <title>Unauthenticated OS Command Injection in a Login Pre-Check</title>
+      <link>https://thevillagehacker.com/posts/os-command-injection-login-rce.html</link>
+      <guid>https://thevillagehacker.com/posts/os-command-injection-login-rce.html</guid>
+      <pubDate>2024-12-10</pubDate>
+      <description>How a Windows-hosted asset management app turned username existence checks into out-of-band command execution and PowerShell reverse shells — with the theory behind testing auth for OS sinks.</description>
+    </item>
+    <item>
+      <title>Free Diamond Memberships: Payment Logic vs Encrypted Add-On APIs</title>
+      <link>https://thevillagehacker.com/posts/hotel-subscription-payment-logic.html</link>
+      <guid>https://thevillagehacker.com/posts/hotel-subscription-payment-logic.html</guid>
+      <pubDate>2023-10-31</pubDate>
+      <description>Reversing client-side AES on a hotel booking platform and abusing payment_method / membership flags to activate Diamond benefits without paying — a business-logic chain under crypto friction.</description>
+    </item>
+    <item>
+      <title>From Mass Assignment to Database Dump: When Type Confusion Becomes SQLi</title>
+      <link>https://thevillagehacker.com/posts/mass-assignment-to-database-dump.html</link>
+      <guid>https://thevillagehacker.com/posts/mass-assignment-to-database-dump.html</guid>
+      <pubDate>2023-07-13</pubDate>
+      <description>How a profile-update mass-assignment bug, array injection, and verbose MySQL errors chained into error-based SQL injection and full database extraction on a Node/Express app.</description>
+    </item>
+    <item>
+      <title>Account Takeover via SessionStorage Authorization</title>
+      <link>https://thevillagehacker.com/posts/ato-session-storage-authorization.html</link>
+      <guid>https://thevillagehacker.com/posts/ato-session-storage-authorization.html</guid>
+      <pubDate>2023-03-30</pubDate>
+      <description>How a financial web app mixed cookie authentication with sessionStorage identity, user enumeration APIs, and OSINT-derived employee emails into full account takeover.</description>
+    </item>
+    <item>
+      <title>CMS Privilege Escalation: Cognito Auth, localStorage Roles</title>
+      <link>https://thevillagehacker.com/posts/cms-cognito-localstorage-authz.html</link>
+      <guid>https://thevillagehacker.com/posts/cms-cognito-localstorage-authz.html</guid>
+      <pubDate>2023-03-25</pubDate>
+      <description>Breaking a multinational CMS that used AWS Cognito for authentication but trusted a localStorage user_role flag for editor/publisher authorization — plus a hidden signup path.</description>
+    </item>
+    <item>
+      <title>Reversing Client-Side AES: When ‘Encrypted APIs’ Are Just Obscurity</title>
+      <link>https://thevillagehacker.com/posts/client-side-encryption-reverse-engineering.html</link>
+      <guid>https://thevillagehacker.com/posts/client-side-encryption-reverse-engineering.html</guid>
+      <pubDate>2023-02-15</pubDate>
+      <description>How hardcoded AES-CBC keys and IVs in shared CDN JavaScript turned encrypted REST traffic into a fully automatable API surface — including CAPTCHA workflow abuse.</description>
+    </item>
+    <item>
+      <title>DLL Search-Order Hijacking to RCE on a Business Automation Client</title>
+      <link>https://thevillagehacker.com/posts/dll-hijacking-business-automation-rce.html</link>
+      <guid>https://thevillagehacker.com/posts/dll-hijacking-business-automation-rce.html</guid>
+      <pubDate>2022-12-15</pubDate>
+      <description>Process Monitor-driven DLL search-order hijacking against a Windows business automation client. A missing module load in a writable path became code execution on startup.</description>
+    </item>
+    <item>
+      <title>Mass Heroku Subdomain Takeover via Dangling DNS</title>
+      <link>https://thevillagehacker.com/posts/massive-heroku-subdomain-takeover.html</link>
+      <guid>https://thevillagehacker.com/posts/massive-heroku-subdomain-takeover.html</guid>
+      <pubDate>2021-05-08</pubDate>
+      <description>Large-scale subdomain enumeration uncovered thousands of hostnames and multiple Heroku CNAMEs pointing at unclaimed apps — a systematic dangling DNS takeover case study.</description>
+    </item>
+  </channel>
+</rss>

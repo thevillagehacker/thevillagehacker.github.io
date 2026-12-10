@@ -25,6 +25,9 @@
     <link rel="icon" href="/assets/images/favicon-32.png" type="image/png" sizes="32x32">
     <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png" sizes="180x180">
     <meta name="theme-color" content="#ffffff">
+    <script>(function(){try{var t=localStorage.getItem("tvh_theme");if(t!=="light"&&t!=="dark")t="light";document.documentElement.setAttribute("data-theme",t);var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute("content",t==="light"?"#ffffff":"#121318");}catch(e){document.documentElement.setAttribute("data-theme","light");}})();</script>
+    <link rel="alternate" type="application/rss+xml" title="thevillagehacker research" href="https://thevillagehacker.com/rss.xml">
+    <meta name="twitter:site" content="@thevillagehackr">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -33,6 +36,7 @@
 </head>
 
 <body class="landing-page">
+    <a class="skip-link" href="#main">Skip to content</a>
 
     <!-- NAVIGATION -->
     <nav class="top-nav landing-nav">
@@ -49,7 +53,7 @@
         </div>
     </nav>
 
-    <div class="container landing-container">
+    <div class="container landing-container" id="main">
 
         <!-- HERO -->
         <section class="landing-hero">
@@ -65,8 +69,7 @@
 
                 <div class="hero-title landing-role">
                     <span class="role-prefix">$</span>
-                    <span id="role-typewriter" class="role-typewriter"></span>
-                    <span class="cursor-blink" aria-hidden="true">█</span>
+                    <span class="role-typewriter">Security Researcher</span>
                 </div>
 
                 <p class="hero-bio">
@@ -84,6 +87,46 @@
             </div>
         </section>
 
+        <!-- LATEST RESEARCH -->
+        <section class="section landing-section" aria-label="Latest research">
+            <div class="section-label">
+                <span class="label-prompt">//</span> Latest research
+            </div>
+            <div class="home-posts post-index">
+                <a class="post-card" href="/posts/ni8mare-n8n-unauth-rce.html">
+                    <div class="post-card-kicker">
+                        <time datetime="2026-04-17">2026-04-17</time>
+                        <span class="post-card-tag tag-advisory">ADVISORY</span>
+                        <span class="post-card-tag tag-critical">CRITICAL</span>
+                    </div>
+                    <h2>Ni8mare: Unauthenticated File Read in n8n Form Workflows</h2>
+                    <p>Breakdown of CVE-2026-21858. A content-type mix-up in n8n form workflows lets an unauthenticated caller choose which file the server reads.</p>
+                    <span class="post-card-more">Read</span>
+                </a>
+                <a class="post-card" href="/posts/os-command-injection-login-rce.html">
+                    <div class="post-card-kicker">
+                        <time datetime="2024-12-10">2024-12-10</time>
+                        <span class="post-card-tag tag-original">ORIGINAL</span>
+                        <span class="post-card-tag tag-critical">CRITICAL</span>
+                    </div>
+                    <h2>Unauthenticated OS Command Injection in a Login Pre-Check</h2>
+                    <p>How a Windows-hosted asset management app turned username existence checks into out-of-band command execution.</p>
+                    <span class="post-card-more">Read</span>
+                </a>
+                <a class="post-card" href="/posts/hotel-subscription-payment-logic.html">
+                    <div class="post-card-kicker">
+                        <time datetime="2023-10-31">2023-10-31</time>
+                        <span class="post-card-tag tag-original">ORIGINAL</span>
+                        <span class="post-card-tag tag-high">HIGH</span>
+                    </div>
+                    <h2>Free Diamond Memberships: Payment Logic vs Encrypted Add-On APIs</h2>
+                    <p>Reversing client-side AES on a hotel booking platform and abusing payment flags to activate Diamond benefits without paying.</p>
+                    <span class="post-card-more">Read</span>
+                </a>
+                <a class="home-posts-all" href="/blog.html">All research notes</a>
+            </div>
+        </section>
+
         <!-- WHAT I DO -->
         <section class="section landing-section">
             <div class="section-label">
@@ -95,7 +138,7 @@
                     <div class="service-icon">[01] ./vuln-research</div>
                     <div class="service-name">Vulnerability Research</div>
                     <div class="service-desc">
-                        Find and analyze product vulnerabilities, assess risk, and build proof-of-concepts.
+                        Find and analyze product vulnerabilities, assess risk, and write up what actually failed.
                     </div>
                     <div class="card-footer-cmd">focus: research · analysis</div>
                 </article>
@@ -121,7 +164,7 @@
         </section>
 
         <!-- CONTACT -->
-        <section class="section landing-section">
+        <section class="section landing-section" id="contact">
             <div class="contact-section landing-contact">
                 <div class="contact-heading">
                     <span class="label-prompt">$</span> Get in touch
@@ -159,6 +202,5 @@
     </div>
 
     <script src="/assets/js/site.js" defer></script>
-    <script src="/assets/js/landing.js" defer></script>
 </body>
 </html>
