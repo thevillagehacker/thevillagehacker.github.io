@@ -178,14 +178,14 @@ POST_TEMPLATE = """\
 <nav class="top-nav landing-nav">
     <div class="nav-inner landing-nav-inner">
         <a href="/" class="nav-brand">
-            <span class="nav-prompt">~/</span>thevillagehacker<span class="nav-path">/posts</span>
+            <img class="nav-logo" src="/assets/images/favicon.svg" alt="thevillagehacker" width="32" height="32">
             <span class="status-dot" title="online"></span>
         </a>
         <div class="nav-right">
-            <span class="nav-clock" id="nav-clock" aria-hidden="true"></span>
             <a href="/" class="nav-link">Home</a>
-            <a href="/blog.html" class="nav-link nav-link-active">Blog</a>
+            <a href="/blog.html" class="nav-link nav-link-active">Blogs</a>
             <a href="/ctf.html" class="nav-link">CTF Writeups</a>
+            <a href="/about.html" class="nav-link">About</a>
         </div>
     </div>
 </nav>
@@ -193,7 +193,7 @@ POST_TEMPLATE = """\
 <div class="container archive-container post-container" id="main">
 
 <header class="post-header">
-    <a class="post-back" href="/blog.html">Blog</a>
+    <a class="post-back" href="/blog.html">Blogs</a>
     <div class="intel-kicker">
         <span class="pulse-ring"></span>
         <span>{kicker_html}</span>
@@ -961,7 +961,6 @@ _BLOG_SHELL_MARKERS = (
     'href="/assets/css/style.css"',
     'class="intel-hero"',
     'id="post-list"',
-    'id="post-count"',
     "body class=",
 )
 
@@ -989,7 +988,7 @@ def publish_to_blog(
     """
     Insert or update a post card in blog.html, newest published date first.
 
-    Only rewrites the #post-list cards and the #post-count label.
+    Only rewrites the #post-list cards, grouped by year.
     """
     blog_path = blog_path or BLOG_HTML
     if not blog_path.is_file():
@@ -1016,7 +1015,20 @@ def publish_to_blog(
         return found.group(1) if found else ""
 
     kept.sort(key=published_of, reverse=True)
-    inner = "\n\n".join(kept)
+    by_year: dict[str, list[str]] = {}
+    for block in kept:
+        year = (published_of(block)[:4] or "undated")
+        by_year.setdefault(year, []).append(block)
+    sections = []
+    for year, blocks in by_year.items():
+        cards = "\n\n".join(blocks)
+        sections.append(
+            f'<section class="year-group" id="y{esc(year)}">\n'
+            f'                <h2 class="year-heading">{esc(year)}</h2>\n'
+            f"{cards}\n"
+            f"            </section>"
+        )
+    inner = "\n\n            ".join(sections)
     start = "<!-- posts:start -->"
     end = "<!-- posts:end -->"
     if start not in original or end not in original:
@@ -1118,6 +1130,7 @@ def rebuild_feeds(blog_html: str | None = None) -> None:
 
     urls = [
         ("https://thevillagehacker.com/", today, "weekly"),
+        ("https://thevillagehacker.com/about.html", today, "monthly"),
         ("https://thevillagehacker.com/blog.html", today, "weekly"),
         ("https://thevillagehacker.com/ctf.html", today, "monthly"),
     ]

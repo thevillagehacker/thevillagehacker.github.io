@@ -5,21 +5,21 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover"/>
 <meta name="theme-color" content="#ffffff"/>
 <script>(function(){try{var t=localStorage.getItem('tvh_theme');if(t!=='light'&&t!=='dark')t='light';document.documentElement.setAttribute('data-theme',t);var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content',t==='light'?'#ffffff':'#121318');}catch(e){document.documentElement.setAttribute('data-theme','light');}})();</script>
-<title>Reversing Client-Side AES: When ‘Encrypted APIs’ Are Just Obscurity — thevillagehacker</title>
+<title>Reversing Client-Side AES: When ‘Encrypted APIs’ Are Just Obscurity | The Village Hacker</title>
 <meta name="description" content="How hardcoded AES-CBC keys and IVs in shared CDN JavaScript turned encrypted REST traffic into a fully automatable API surface — including CAPTCHA workflow abuse."/>
 <link rel="canonical" href="https://thevillagehacker.com/posts/client-side-encryption-reverse-engineering.html"/>
 <link rel="alternate" type="application/rss+xml" title="thevillagehacker research" href="https://thevillagehacker.com/rss.xml"/>
 <meta property="og:type" content="article"/>
-<meta property="og:site_name" content="thevillagehacker"/>
+<meta property="og:site_name" content="The Village Hacker"/>
 <meta property="og:url" content="https://thevillagehacker.com/posts/client-side-encryption-reverse-engineering.html"/>
-<meta property="og:title" content="Reversing Client-Side AES: When ‘Encrypted APIs’ Are Just Obscurity — thevillagehacker"/>
+<meta property="og:title" content="Reversing Client-Side AES: When ‘Encrypted APIs’ Are Just Obscurity | The Village Hacker"/>
 <meta property="og:description" content="How hardcoded AES-CBC keys and IVs in shared CDN JavaScript turned encrypted REST traffic into a fully automatable API surface — including CAPTCHA workflow abuse."/>
 <meta property="og:image" content="https://thevillagehacker.com/assets/images/blogs/client-side-encryption-reverse-engineering.jpg"/>
 <meta property="og:image:alt" content="Reversing Client-Side AES: When ‘Encrypted APIs’ Are Just Obscurity"/>
 <meta property="article:published_time" content="2023-02-15"/>
 <meta name="twitter:card" content="summary_large_image"/>
 <meta name="twitter:site" content="@thevillagehackr"/>
-<meta name="twitter:title" content="Reversing Client-Side AES: When ‘Encrypted APIs’ Are Just Obscurity — thevillagehacker"/>
+<meta name="twitter:title" content="Reversing Client-Side AES: When ‘Encrypted APIs’ Are Just Obscurity | The Village Hacker"/>
 <meta name="twitter:description" content="How hardcoded AES-CBC keys and IVs in shared CDN JavaScript turned encrypted REST traffic into a fully automatable API surface — including CAPTCHA workflow abuse."/>
 <meta name="twitter:image" content="https://thevillagehacker.com/assets/images/blogs/client-side-encryption-reverse-engineering.jpg"/>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Reversing Client-Side AES: When \u2018Encrypted APIs\u2019 Are Just Obscurity", "description": "How hardcoded AES-CBC keys and IVs in shared CDN JavaScript turned encrypted REST traffic into a fully automatable API surface \u2014 including CAPTCHA workflow abuse.", "datePublished": "2023-02-15", "url": "https://thevillagehacker.com/posts/client-side-encryption-reverse-engineering.html", "mainEntityOfPage": "https://thevillagehacker.com/posts/client-side-encryption-reverse-engineering.html", "image": "https://thevillagehacker.com/assets/images/blogs/client-side-encryption-reverse-engineering.jpg", "author": {"@type": "Person", "name": "Naveen Jagadeesan", "url": "https://thevillagehacker.com/"}, "publisher": {"@type": "Person", "name": "Naveen Jagadeesan", "url": "https://thevillagehacker.com/"}}</script>
@@ -39,14 +39,14 @@
 <nav class="top-nav landing-nav">
     <div class="nav-inner landing-nav-inner">
         <a href="/" class="nav-brand">
-            <span class="nav-prompt">~/</span>thevillagehacker<span class="nav-path">/posts</span>
+            <img class="nav-logo" src="/assets/images/favicon.svg" alt="thevillagehacker" width="32" height="32">
             <span class="status-dot" title="online"></span>
         </a>
         <div class="nav-right">
-            <span class="nav-clock" id="nav-clock" aria-hidden="true"></span>
             <a href="/" class="nav-link">Home</a>
-            <a href="/blog.html" class="nav-link nav-link-active">Blog</a>
+            <a href="/blog.html" class="nav-link nav-link-active">Blogs</a>
             <a href="/ctf.html" class="nav-link">CTF Writeups</a>
+            <a href="/about.html" class="nav-link">About</a>
         </div>
     </div>
 </nav>
@@ -54,7 +54,7 @@
 <div class="container archive-container post-container" id="main">
 
 <header class="post-header">
-    <a class="post-back" href="/blog.html">Blog</a>
+    <a class="post-back" href="/blog.html">Blogs</a>
     <div class="intel-kicker">
         <span class="pulse-ring"></span>
         <span>ORIGINAL · WEB APPLICATION SECURITY</span>

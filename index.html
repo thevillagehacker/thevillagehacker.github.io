@@ -3,22 +3,22 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-    <title>Naveen Jagadeesan // Security Researcher</title>
-    <meta name="description" content="Security researcher focused on vulnerability research, security analysis, and defensive improvement.">
+    <title>The Village Hacker</title>
+    <meta name="description" content="Security researcher and CTF player.">
 
     <link rel="canonical" href="https://thevillagehacker.com/">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="thevillagehacker">
     <meta property="og:url" content="https://thevillagehacker.com/">
-    <meta property="og:title" content="Naveen Jagadeesan // Security Researcher">
-    <meta property="og:description" content="Security researcher focused on vulnerability research, security analysis, and defensive improvement.">
+    <meta property="og:title" content="thevillagehacker">
+    <meta property="og:description" content="Security researcher and CTF player.">
     <meta property="og:image" content="https://thevillagehacker.com/assets/images/img.png">
     <meta property="og:image:width" content="1673">
     <meta property="og:image:height" content="940">
     <meta property="og:image:alt" content="thevillagehacker — Security Researcher">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Naveen Jagadeesan // Security Researcher">
-    <meta name="twitter:description" content="Security researcher focused on vulnerability research, security analysis, and defensive improvement.">
+    <meta name="twitter:title" content="thevillagehacker">
+    <meta name="twitter:description" content="Security researcher and CTF player.">
     <meta name="twitter:image" content="https://thevillagehacker.com/assets/images/img.png">
 
     <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
@@ -35,169 +35,51 @@
     <link rel="stylesheet" href="/assets/css/style.css">
 </head>
 
-<body class="landing-page">
+<body class="landing-page home-page">
     <a class="skip-link" href="#main">Skip to content</a>
 
-    <!-- NAVIGATION -->
     <nav class="top-nav landing-nav">
         <div class="nav-inner landing-nav-inner">
             <a href="/" class="nav-brand">
-                <span class="nav-prompt">~/</span>thevillagehacker
+                <img class="nav-logo" src="/assets/images/favicon.svg" alt="thevillagehacker" width="32" height="32">
                 <span class="status-dot" title="online"></span>
             </a>
             <div class="nav-right">
-                <span class="nav-clock" id="nav-clock" aria-hidden="true"></span>
-                <a href="/blog.html" class="nav-link">Blog</a>
+                <a href="/blog.html" class="nav-link">Blogs</a>
                 <a href="/ctf.html" class="nav-link">CTF Writeups</a>
+                <a href="/about.html" class="nav-link">About</a>
             </div>
         </div>
     </nav>
 
     <div class="container landing-container" id="main">
 
-        <!-- HERO -->
-        <section class="landing-hero">
-            <div class="landing-identity">
-                <div class="session-badge">
-                    <span class="pulse-ring"></span>
-                    <span data-badge-text>SESSION ACTIVE · RESEARCH NODE</span>
-                </div>
+        <header class="home-profile">
+            <h1 class="home-name">TheVillageHacker</h1>
+            <p class="home-line">Security researcher and CTF player.</p>
+        </header>
 
-                <h1 class="hero-name">
-                    <span>Naveen Jagadeesan</span>
-                </h1>
-
-                <div class="hero-title landing-role">
-                    <span class="role-prefix">$</span>
-                    <span class="role-typewriter">Security Researcher</span>
-                </div>
-
-                <p class="hero-bio">
-                    Security researcher focused on finding and understanding vulnerabilities
-                    so they can be fixed. I work on <strong>vulnerability research</strong>,
-                    security analysis, and practical offensive security.
-                </p>
-
-                <div class="hero-tags" aria-label="Focus areas">
-                    <span class="htag">Research</span>
-                    <span class="htag">Analysis</span>
-                    <span class="htag">Offensive Security</span>
-                    <span class="htag">Consultancy</span>
-                </div>
-            </div>
-        </section>
-
-        <!-- LATEST RESEARCH -->
-        <section class="section landing-section" aria-label="Latest research">
-            <div class="section-label">
-                <span class="label-prompt">//</span> Latest research
-            </div>
-            <div class="home-posts post-index">
-                <a class="post-card" href="/posts/ni8mare-n8n-unauth-rce.html">
-                    <div class="post-card-kicker">
-                        <time datetime="2026-04-17">2026-04-17</time>
-                        <span class="post-card-tag tag-advisory">ADVISORY</span>
-                        <span class="post-card-tag tag-critical">CRITICAL</span>
-                    </div>
-                    <h2>Ni8mare: Unauthenticated File Read in n8n Form Workflows</h2>
-                    <p>Breakdown of CVE-2026-21858. A content-type mix-up in n8n form workflows lets an unauthenticated caller choose which file the server reads.</p>
-                    <span class="post-card-more">Read</span>
-                </a>
-                <a class="post-card" href="/posts/os-command-injection-login-rce.html">
-                    <div class="post-card-kicker">
-                        <time datetime="2024-12-10">2024-12-10</time>
-                        <span class="post-card-tag tag-original">ORIGINAL</span>
-                        <span class="post-card-tag tag-critical">CRITICAL</span>
-                    </div>
-                    <h2>Unauthenticated OS Command Injection in a Login Pre-Check</h2>
-                    <p>How a Windows-hosted asset management app turned username existence checks into out-of-band command execution.</p>
-                    <span class="post-card-more">Read</span>
-                </a>
-                <a class="post-card" href="/posts/hotel-subscription-payment-logic.html">
-                    <div class="post-card-kicker">
-                        <time datetime="2023-10-31">2023-10-31</time>
-                        <span class="post-card-tag tag-original">ORIGINAL</span>
-                        <span class="post-card-tag tag-high">HIGH</span>
-                    </div>
-                    <h2>Free Diamond Memberships: Payment Logic vs Encrypted Add-On APIs</h2>
-                    <p>Reversing client-side AES on a hotel booking platform and abusing payment flags to activate Diamond benefits without paying.</p>
-                    <span class="post-card-more">Read</span>
-                </a>
-                <a class="home-posts-all" href="/blog.html">All research notes</a>
-            </div>
-        </section>
-
-        <!-- WHAT I DO -->
-        <section class="section landing-section">
-            <div class="section-label">
-                <span class="label-prompt">//</span> What I Do
-            </div>
-
-            <div class="services-grid">
-                <article class="service-card landing-card">
-                    <div class="service-icon">[01] ./vuln-research</div>
-                    <div class="service-name">Vulnerability Research</div>
-                    <div class="service-desc">
-                        Find and analyze product vulnerabilities, assess risk, and write up what actually failed.
-                    </div>
-                    <div class="card-footer-cmd">focus: research · analysis</div>
-                </article>
-
-                <article class="service-card landing-card">
-                    <div class="service-icon">[02] ./consult-rd</div>
-                    <div class="service-name">Security Consultancy — R&amp;D</div>
-                    <div class="service-desc">
-                        Help teams with hard security research problems, analysis workflows, and tooling.
-                    </div>
-                    <div class="card-footer-cmd">scope: research · tooling</div>
-                </article>
-
-                <article class="service-card landing-card">
-                    <div class="service-icon">[03] ./appsec-testing</div>
-                    <div class="service-name">Penetration Testing</div>
-                    <div class="service-desc">
-                        Penetration testing and secure code review, including SAST, DAST, and software composition analysis.
-                    </div>
-                    <div class="card-footer-cmd">scope: pentest · sast · dast · sca</div>
-                </article>
-            </div>
-        </section>
-
-        <!-- CONTACT -->
-        <section class="section landing-section" id="contact">
-            <div class="contact-section landing-contact">
-                <div class="contact-heading">
-                    <span class="label-prompt">$</span> Get in touch
-                </div>
-                <p class="contact-text">
-                    Professional inquiries on LinkedIn. Code &amp; projects on GitHub. Quick notes on X.
-                </p>
-                <div class="contact-actions">
-                    <a href="https://linkedin.com/in/thevillagehacker" target="_blank" rel="noopener" class="contact-link">
-                        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                            <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
-                        </svg>
-                        LinkedIn
-                    </a>
-                    <a href="https://github.com/thevillagehacker" target="_blank" rel="noopener" class="contact-link contact-link-secondary">
-                        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                            <path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.387-1.333-1.757-1.333-1.757-1.09-.744.083-.729.083-.729 1.205.084 1.84 1.236 1.84 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/>
-                        </svg>
-                        GitHub
-                    </a>
-                    <a href="https://x.com/thevillagehackr" target="_blank" rel="noopener" class="contact-link contact-link-secondary">
-                        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                            <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
-                        </svg>
-                        X
-                    </a>
-                </div>
-            </div>
-        </section>
+        <div class="home-feed">
+            <article class="home-item">
+                <h2><a href="/posts/ni8mare-n8n-unauth-rce.html">Ni8mare: Unauthenticated File Read in n8n Form Workflows</a></h2>
+                <time datetime="2026-04-17">Apr 17, 2026</time>
+                <p>Breakdown of CVE-2026-21858. A content-type mix-up in n8n form workflows lets an unauthenticated caller choose which file the server reads. Fixed in 1.121.0.</p>
+            </article>
+            <article class="home-item">
+                <h2><a href="/posts/os-command-injection-login-rce.html">Unauthenticated OS Command Injection in a Login Pre-Check</a></h2>
+                <time datetime="2024-12-10">Dec 10, 2024</time>
+                <p>How a Windows-hosted asset management app turned username existence checks into out-of-band command execution and PowerShell reverse shells — with the theory behind testing auth for OS sinks.</p>
+            </article>
+            <article class="home-item">
+                <h2><a href="/posts/hotel-subscription-payment-logic.html">Free Diamond Memberships: Payment Logic vs Encrypted Add-On APIs</a></h2>
+                <time datetime="2023-10-31">Oct 31, 2023</time>
+                <p>Reversing client-side AES on a hotel booking platform and abusing payment_method / membership flags to activate Diamond benefits without paying — a business-logic chain under crypto friction.</p>
+            </article>
+            <p class="home-more"><a href="/blog.html">All posts</a></p>
+        </div>
 
         <footer class="landing-footer">
             <span class="footer-left">© <span id="year"></span> thevillagehacker · built with curiosity &amp; caffeine</span>
-            <span class="footer-right" id="uptime">uptime: --</span>
         </footer>
     </div>
 

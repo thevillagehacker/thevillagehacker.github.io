@@ -128,14 +128,14 @@ def main() -> None:
     <nav class="top-nav landing-nav">
         <div class="nav-inner landing-nav-inner">
             <a href="/" class="nav-brand">
-                <span class="nav-prompt">~/</span>thevillagehacker<span class="nav-path">/ctf</span>
+                <img class="nav-logo" src="/assets/images/favicon.svg" alt="thevillagehacker" width="32" height="32">
                 <span class="status-dot" title="online"></span>
             </a>
             <div class="nav-right">
-                <span class="nav-clock" id="nav-clock" aria-hidden="true"></span>
                 <a href="/" class="nav-link">Home</a>
-                <a href="/blog.html" class="nav-link">Blog</a>
+                <a href="/blog.html" class="nav-link">Blogs</a>
                 <a href="/ctf.html" class="nav-link nav-link-active">CTF Writeups</a>
+                <a href="/about.html" class="nav-link">About</a>
             </div>
         </div>
     </nav>

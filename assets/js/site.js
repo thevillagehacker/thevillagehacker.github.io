@@ -1,5 +1,5 @@
 /**
- * Shared page behavior for the live site: theme, nav clock, year, uptime.
+ * Shared page behavior for the live site: theme and year.
  */
 (function () {
   "use strict";
@@ -71,37 +71,13 @@
     document.documentElement.setAttribute("data-theme", "light");
   }
 
-  function initClock() {
-    const el = $("#nav-clock");
-    if (!el) return;
-    const tick = () => {
-      el.textContent = new Date().toISOString().replace("T", " ").slice(0, 19) + "Z";
-    };
-    tick();
-    setInterval(tick, 1000);
-  }
-
   function initPageMeta() {
     const year = $("#year");
     if (year) year.textContent = String(new Date().getFullYear());
-
-    const uptime = $("#uptime");
-    if (!uptime) return;
-    const pageStart = Date.now();
-    const tick = () => {
-      const sec = Math.floor((Date.now() - pageStart) / 1000);
-      const h = String(Math.floor(sec / 3600)).padStart(2, "0");
-      const m = String(Math.floor((sec % 3600) / 60)).padStart(2, "0");
-      const s = String(sec % 60).padStart(2, "0");
-      uptime.textContent = `uptime: ${h}:${m}:${s}`;
-    };
-    tick();
-    setInterval(tick, 1000);
   }
 
   function init() {
     injectThemeToggle();
-    initClock();
     initPageMeta();
   }
 

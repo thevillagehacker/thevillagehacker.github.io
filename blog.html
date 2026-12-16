@@ -3,21 +3,21 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-    <title>Blog — thevillagehacker</title>
+    <title>Blogs | The Village Hacker</title>
     <meta name="description" content="Vulnerability research notes and tooling writeups.">
 
     <link rel="canonical" href="https://thevillagehacker.com/blog.html">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="thevillagehacker">
     <meta property="og:url" content="https://thevillagehacker.com/blog.html">
-    <meta property="og:title" content="Blog — thevillagehacker">
+    <meta property="og:title" content="Blogs | The Village Hacker">
     <meta property="og:description" content="Vulnerability research notes and tooling writeups.">
     <meta property="og:image" content="https://thevillagehacker.com/assets/images/img.png">
     <meta property="og:image:width" content="1673">
     <meta property="og:image:height" content="940">
     <meta property="og:image:alt" content="thevillagehacker — Security Researcher">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Blog — thevillagehacker">
+    <meta name="twitter:title" content="Blogs | The Village Hacker">
     <meta name="twitter:description" content="Vulnerability research notes and tooling writeups.">
     <meta name="twitter:image" content="https://thevillagehacker.com/assets/images/img.png">
 
@@ -41,14 +41,14 @@
     <nav class="top-nav landing-nav">
         <div class="nav-inner landing-nav-inner">
             <a href="/" class="nav-brand">
-                <span class="nav-prompt">~/</span>thevillagehacker<span class="nav-path">/blog</span>
+                <img class="nav-logo" src="/assets/images/favicon.svg" alt="thevillagehacker" width="32" height="32">
                 <span class="status-dot" title="online"></span>
             </a>
             <div class="nav-right">
-                <span class="nav-clock" id="nav-clock" aria-hidden="true"></span>
                 <a href="/" class="nav-link">Home</a>
-                <a href="/blog.html" class="nav-link nav-link-active">Blog</a>
+                <a href="/blog.html" class="nav-link nav-link-active">Blogs</a>
                 <a href="/ctf.html" class="nav-link">CTF Writeups</a>
+                <a href="/about.html" class="nav-link">About</a>
             </div>
         </div>
     </nav>
@@ -58,19 +58,20 @@
             <div class="intel-hero-main">
                 <div class="intel-kicker">
                     <span class="pulse-ring"></span>
-                    <span>BLOG</span>
+                    <span>BLOGS</span>
                 </div>
-                <h1 class="intel-title">Research notes</h1>
+                <h1 class="intel-title">Blogs</h1>
                 <p class="intel-lead">
                     Vulnerability writeups and notes on tooling.
                     Targets in the research posts are redacted.
                 </p>
-                <p class="post-count-line" id="post-count">9 posts</p>
             </div>
         </section>
 
         <div class="post-index" id="post-list">
             <!-- posts:start -->
+            <section class="year-group" id="y2026">
+                <h2 class="year-heading">2026</h2>
 <a class="post-card" href="/posts/ni8mare-n8n-unauth-rce.html" data-published="2026-04-17" data-severity="critical" data-kind="advisory">
                     <div class="post-card-kicker">
                         <time datetime="2026-04-17">2026-04-17</time>
@@ -82,7 +83,10 @@
                     <p>Breakdown of CVE-2026-21858. A content-type mix-up in n8n form workflows lets an unauthenticated caller choose which file the server reads. Fixed in 1.121.0.</p>
                     <span class="post-card-more">Read</span>
                 </a>
+            </section>
 
+            <section class="year-group" id="y2024">
+                <h2 class="year-heading">2024</h2>
 <a class="post-card" href="/posts/os-command-injection-login-rce.html" data-published="2024-12-10" data-severity="critical" data-kind="original">
                     <div class="post-card-kicker">
                         <time datetime="2024-12-10">2024-12-10</time>
@@ -94,7 +98,10 @@
                     <p>How a Windows-hosted asset management app turned username existence checks into out-of-band command execution and PowerShell reverse shells — with the theory behind testing auth for OS sinks.</p>
                     <span class="post-card-more">Read</span>
                 </a>
+            </section>
 
+            <section class="year-group" id="y2023">
+                <h2 class="year-heading">2023</h2>
 <a class="post-card" href="/posts/hotel-subscription-payment-logic.html" data-published="2023-10-31" data-severity="high" data-kind="original">
                     <div class="post-card-kicker">
                         <time datetime="2023-10-31">2023-10-31</time>
@@ -154,7 +161,10 @@
                     <p>How hardcoded AES-CBC keys and IVs in shared CDN JavaScript turned encrypted REST traffic into a fully automatable API surface — including CAPTCHA workflow abuse.</p>
                     <span class="post-card-more">Read</span>
                 </a>
+            </section>
 
+            <section class="year-group" id="y2022">
+                <h2 class="year-heading">2022</h2>
 <a class="post-card" href="/posts/dll-hijacking-business-automation-rce.html" data-published="2022-12-15" data-severity="high" data-kind="original">
                     <div class="post-card-kicker">
                         <time datetime="2022-12-15">2022-12-15</time>
@@ -166,7 +176,10 @@
                     <p>Process Monitor-driven DLL search-order hijacking against a Windows business automation client. A missing module load in a writable path became code execution on startup.</p>
                     <span class="post-card-more">Read</span>
                 </a>
+            </section>
 
+            <section class="year-group" id="y2021">
+                <h2 class="year-heading">2021</h2>
 <a class="post-card" href="/posts/massive-heroku-subdomain-takeover.html" data-published="2021-05-08" data-severity="high" data-kind="original">
                     <div class="post-card-kicker">
                         <time datetime="2021-05-08">2021-05-08</time>
@@ -178,12 +191,12 @@
                     <p>Large-scale subdomain enumeration uncovered thousands of hostnames and multiple Heroku CNAMEs pointing at unclaimed apps — a systematic dangling DNS takeover case study.</p>
                     <span class="post-card-more">Read</span>
                 </a>
+            </section>
             <!-- posts:end -->
         </div>
 
         <footer class="landing-footer archive-footer">
             <span class="footer-left">© <span id="year"></span> thevillagehacker</span>
-            <span class="footer-right" id="uptime">uptime: --</span>
         </footer>
     </div>
 

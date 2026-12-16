@@ -5,21 +5,21 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover"/>
 <meta name="theme-color" content="#ffffff"/>
 <script>(function(){try{var t=localStorage.getItem('tvh_theme');if(t!=='light'&&t!=='dark')t='light';document.documentElement.setAttribute('data-theme',t);var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute('content',t==='light'?'#ffffff':'#121318');}catch(e){document.documentElement.setAttribute('data-theme','light');}})();</script>
-<title>Mass Heroku Subdomain Takeover via Dangling DNS — thevillagehacker</title>
+<title>Mass Heroku Subdomain Takeover via Dangling DNS | The Village Hacker</title>
 <meta name="description" content="Large-scale subdomain enumeration uncovered thousands of hostnames and multiple Heroku CNAMEs pointing at unclaimed apps — a systematic dangling DNS takeover case study."/>
 <link rel="canonical" href="https://thevillagehacker.com/posts/massive-heroku-subdomain-takeover.html"/>
 <link rel="alternate" type="application/rss+xml" title="thevillagehacker research" href="https://thevillagehacker.com/rss.xml"/>
 <meta property="og:type" content="article"/>
-<meta property="og:site_name" content="thevillagehacker"/>
+<meta property="og:site_name" content="The Village Hacker"/>
 <meta property="og:url" content="https://thevillagehacker.com/posts/massive-heroku-subdomain-takeover.html"/>
-<meta property="og:title" content="Mass Heroku Subdomain Takeover via Dangling DNS — thevillagehacker"/>
+<meta property="og:title" content="Mass Heroku Subdomain Takeover via Dangling DNS | The Village Hacker"/>
 <meta property="og:description" content="Large-scale subdomain enumeration uncovered thousands of hostnames and multiple Heroku CNAMEs pointing at unclaimed apps — a systematic dangling DNS takeover case study."/>
 <meta property="og:image" content="https://thevillagehacker.com/assets/images/blogs/massive-heroku-subdomain-takeover.jpg"/>
 <meta property="og:image:alt" content="Mass Heroku Subdomain Takeover via Dangling DNS"/>
 <meta property="article:published_time" content="2021-05-08"/>
 <meta name="twitter:card" content="summary_large_image"/>
 <meta name="twitter:site" content="@thevillagehackr"/>
-<meta name="twitter:title" content="Mass Heroku Subdomain Takeover via Dangling DNS — thevillagehacker"/>
+<meta name="twitter:title" content="Mass Heroku Subdomain Takeover via Dangling DNS | The Village Hacker"/>
 <meta name="twitter:description" content="Large-scale subdomain enumeration uncovered thousands of hostnames and multiple Heroku CNAMEs pointing at unclaimed apps — a systematic dangling DNS takeover case study."/>
 <meta name="twitter:image" content="https://thevillagehacker.com/assets/images/blogs/massive-heroku-subdomain-takeover.jpg"/>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Mass Heroku Subdomain Takeover via Dangling DNS", "description": "Large-scale subdomain enumeration uncovered thousands of hostnames and multiple Heroku CNAMEs pointing at unclaimed apps \u2014 a systematic dangling DNS takeover case study.", "datePublished": "2021-05-08", "url": "https://thevillagehacker.com/posts/massive-heroku-subdomain-takeover.html", "mainEntityOfPage": "https://thevillagehacker.com/posts/massive-heroku-subdomain-takeover.html", "image": "https://thevillagehacker.com/assets/images/blogs/massive-heroku-subdomain-takeover.jpg", "author": {"@type": "Person", "name": "Naveen Jagadeesan", "url": "https://thevillagehacker.com/"}, "publisher": {"@type": "Person", "name": "Naveen Jagadeesan", "url": "https://thevillagehacker.com/"}}</script>
@@ -39,14 +39,14 @@
 <nav class="top-nav landing-nav">
     <div class="nav-inner landing-nav-inner">
         <a href="/" class="nav-brand">
-            <span class="nav-prompt">~/</span>thevillagehacker<span class="nav-path">/posts</span>
+            <img class="nav-logo" src="/assets/images/favicon.svg" alt="thevillagehacker" width="32" height="32">
             <span class="status-dot" title="online"></span>
         </a>
         <div class="nav-right">
-            <span class="nav-clock" id="nav-clock" aria-hidden="true"></span>
             <a href="/" class="nav-link">Home</a>
-            <a href="/blog.html" class="nav-link nav-link-active">Blog</a>
+            <a href="/blog.html" class="nav-link nav-link-active">Blogs</a>
             <a href="/ctf.html" class="nav-link">CTF Writeups</a>
+            <a href="/about.html" class="nav-link">About</a>
         </div>
     </div>
 </nav>
@@ -54,7 +54,7 @@
 <div class="container archive-container post-container" id="main">
 
 <header class="post-header">
-    <a class="post-back" href="/blog.html">Blog</a>
+    <a class="post-back" href="/blog.html">Blogs</a>
     <div class="intel-kicker">
         <span class="pulse-ring"></span>
         <span>ORIGINAL · WEB APPLICATION SECURITY</span>
