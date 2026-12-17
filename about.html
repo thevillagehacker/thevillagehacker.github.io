@@ -4,21 +4,21 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <title>About | The Village Hacker</title>
-    <meta name="description" content="Naveen Jagadeesan is a security researcher and CTF player. His work covers vulnerability research and practical offensive security across web, API, mobile, and thick-client apps, along with code review.">
+    <meta name="description" content="Naveen Jagadeesan is a security researcher working in application security across web, API, mobile and thick-client apps.">
 
     <link rel="canonical" href="https://thevillagehacker.com/about.html">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="thevillagehacker">
     <meta property="og:url" content="https://thevillagehacker.com/about.html">
-    <meta property="og:title" content="About — thevillagehacker">
-    <meta property="og:description" content="Naveen Jagadeesan is a security researcher and CTF player. His work covers vulnerability research and practical offensive security across web, API, mobile, and thick-client apps, along with code review.">
+    <meta property="og:title" content="About | The Village Hacker">
+    <meta property="og:description" content="Naveen Jagadeesan is a security researcher working in application security across web, API, mobile and thick-client apps.">
     <meta property="og:image" content="https://thevillagehacker.com/assets/images/img.png">
     <meta property="og:image:width" content="1673">
     <meta property="og:image:height" content="940">
     <meta property="og:image:alt" content="thevillagehacker — Security Researcher">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="About — thevillagehacker">
-    <meta name="twitter:description" content="Naveen Jagadeesan is a security researcher and CTF player. His work covers vulnerability research and practical offensive security across web, API, mobile, and thick-client apps, along with code review.">
+    <meta name="twitter:title" content="About | The Village Hacker">
+    <meta name="twitter:description" content="Naveen Jagadeesan is a security researcher working in application security across web, API, mobile and thick-client apps.">
     <meta name="twitter:image" content="https://thevillagehacker.com/assets/images/img.png">
 
     <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
@@ -35,10 +35,10 @@
     <link rel="stylesheet" href="/assets/css/style.css">
 </head>
 
-<body class="landing-page about-page">
+<body class="landing-page about-sheet">
     <a class="skip-link" href="#main">Skip to content</a>
 
-    <nav class="top-nav landing-nav">
+    <nav class="top-nav landing-nav" aria-label="Main">
         <div class="nav-inner landing-nav-inner">
             <a href="/" class="nav-brand">
                 <img class="nav-logo" src="/assets/images/favicon.svg" alt="thevillagehacker" width="32" height="32">
@@ -53,30 +53,49 @@
         </div>
     </nav>
 
-    <div class="container landing-container" id="main">
-
-        <header class="home-profile">
-            <h1 class="home-name">The Village Hacker</h1>
-            <p class="home-line">Security Researcher</p>
-        </header>
-
-        <section class="about-copy" aria-label="About">
-            <h2>About</h2>
-            <p class="about-paragraph">
-                Naveen Jagadeesan is a security researcher and CTF player. His work covers vulnerability research and practical offensive security across web, API, mobile, and thick-client apps, along with code review.
-            </p>
-            <p class="about-links">
-                <a href="https://linkedin.com/in/thevillagehacker" target="_blank" rel="noopener">LinkedIn</a>
-                <span class="split" aria-hidden="true">|</span>
-                <a href="https://github.com/thevillagehacker" target="_blank" rel="noopener">GitHub</a>
-                <span class="split" aria-hidden="true">|</span>
-                <a href="https://x.com/thevillagehackr" target="_blank" rel="noopener">X</a>
-            </p>
+    <div class="sheet" id="main">
+        <section class="sheet-hero">
+            <div>
+                <p class="board-prompt">$ cat about.md</p>
+                <h1 class="sheet-title" align="justify">Hey, I'm Naveen</h1>
+                <p align="justify">I'm a security researcher, better known as thevillagehacker. I break into applications for a living, legally. Most days that means testing web, API, mobile and thick-client apps, reviewing source code, and helping teams fix what I find before someone else finds it.</p>
+                <p class="sheet-muted" align="justify">What I enjoy most is finding the assumption a developer was sure nobody would test: a role stored in localStorage, an AES key shipped in JavaScript, a username check that happens to run shell commands. This site is where I write up how those break.</p>
+            </div>
+            <aside class="term" aria-label="Quick profile">
+                <p class="board-prompt">$ whoami</p>
+                <dl>
+                    <dt>Name</dt><dd>Naveen Jagadeesan</dd>
+                    <dt>Role</dt><dd>security researcher</dd>
+                    <dt>Focus</dt><dd>web, api, mobile, thick client</dd>
+                    <dt>Also</dt><dd>code review, ctf</dd>
+                    <dt>Location</dt><dd>india</dd>
+                </dl>
+            </aside>
         </section>
 
-        <footer class="landing-footer">
-            <span class="footer-left">© <span id="year"></span> thevillagehacker · built with curiosity &amp; caffeine</span>
-        </footer>
+        <h2>What I work on</h2>
+        <div class="sheet-grid">
+            <a class="sheet-card" href="/posts/ato-session-storage-authorization.html"><strong>Auth and access control</strong><span>Account takeover writeup →</span></a>
+            <a class="sheet-card" href="/posts/client-side-encryption-reverse-engineering.html"><strong>Client-side crypto</strong><span>Reversing AES writeup →</span></a>
+            <a class="sheet-card" href="/posts/os-command-injection-login-rce.html"><strong>Injection and RCE</strong><span>Command injection writeup →</span></a>
+        </div>
+
+        <h2>Things I've built</h2>
+        <ul class="sheet-tools">
+            <li><a href="https://github.com/thevillagehacker/Phantom-Proxy" target="_blank" rel="noopener"><b>Phantom-Proxy</b><span>HTTP traffic inspector and repeater for Edge/Chrome DevTools</span></a></li>
+            <li><a href="https://github.com/thevillagehacker/JWT-auditor" target="_blank" rel="noopener"><b>JWT-auditor</b><span>JWT security audit framework, written in Go</span></a></li>
+            <li><a href="https://github.com/thevillagehacker/Bug-Hunting-Arsenal" target="_blank" rel="noopener"><b>Bug-Hunting-Arsenal</b><span>Payloads, tools, tips and tricks for bug hunting</span></a></li>
+        </ul>
+
+        <h2>Say hi</h2>
+        <p>Found a mistake in a writeup, or want to work on something together? Message me.</p>
+        <div class="sheet-links">
+            <a class="board-btn board-btn-primary" href="https://linkedin.com/in/thevillagehacker" target="_blank" rel="noopener">LinkedIn</a>
+            <a class="board-btn" href="https://github.com/thevillagehacker" target="_blank" rel="noopener">GitHub</a>
+            <a class="board-btn" href="https://x.com/thevillagehackr" target="_blank" rel="noopener">X</a>
+        </div>
+
+        <footer class="sheet-foot">© <span id="year"></span> thevillagehacker · built with curiosity &amp; caffeine</footer>
     </div>
 
     <script src="/assets/js/site.js" defer></script>

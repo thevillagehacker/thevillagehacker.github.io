@@ -3,29 +3,29 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-    <title>The Village Hacker</title>
-    <meta name="description" content="Security researcher and CTF player.">
+    <title>Home | The Village Hacker</title>
+    <meta name="description" content="I break web, API, mobile and thick-client apps, then write up how.">
 
     <link rel="canonical" href="https://thevillagehacker.com/">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="thevillagehacker">
     <meta property="og:url" content="https://thevillagehacker.com/">
-    <meta property="og:title" content="thevillagehacker">
-    <meta property="og:description" content="Security researcher and CTF player.">
+    <meta property="og:title" content="Naveen Jagadeesan // thevillagehacker">
+    <meta property="og:description" content="I break web, API, mobile and thick-client apps, then write up how.">
     <meta property="og:image" content="https://thevillagehacker.com/assets/images/img.png">
     <meta property="og:image:width" content="1673">
     <meta property="og:image:height" content="940">
     <meta property="og:image:alt" content="thevillagehacker — Security Researcher">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="thevillagehacker">
-    <meta name="twitter:description" content="Security researcher and CTF player.">
+    <meta name="twitter:title" content="Naveen Jagadeesan // thevillagehacker">
+    <meta name="twitter:description" content="I break web, API, mobile and thick-client apps, then write up how.">
     <meta name="twitter:image" content="https://thevillagehacker.com/assets/images/img.png">
 
     <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
     <link rel="icon" href="/assets/images/favicon-32.png" type="image/png" sizes="32x32">
     <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png" sizes="180x180">
-    <meta name="theme-color" content="#ffffff">
-    <script>(function(){try{var t=localStorage.getItem("tvh_theme");if(t!=="light"&&t!=="dark")t="light";document.documentElement.setAttribute("data-theme",t);var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute("content",t==="light"?"#ffffff":"#121318");}catch(e){document.documentElement.setAttribute("data-theme","light");}})();</script>
+    <meta name="theme-color" content="#17181d">
+    <script>(function(){try{var t=localStorage.getItem("tvh_theme");if(t!=="light"&&t!=="dark")t="light";document.documentElement.setAttribute("data-theme",t);var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute("content",t==="light"?"#ffffff":"#17181d");}catch(e){document.documentElement.setAttribute("data-theme","light");}})();</script>
     <link rel="alternate" type="application/rss+xml" title="thevillagehacker research" href="https://thevillagehacker.com/rss.xml">
     <meta name="twitter:site" content="@thevillagehackr">
 
@@ -35,16 +35,17 @@
     <link rel="stylesheet" href="/assets/css/style.css">
 </head>
 
-<body class="landing-page home-page">
+<body class="landing-page home-board">
     <a class="skip-link" href="#main">Skip to content</a>
 
-    <nav class="top-nav landing-nav">
+    <nav class="top-nav landing-nav" aria-label="Main">
         <div class="nav-inner landing-nav-inner">
             <a href="/" class="nav-brand">
                 <img class="nav-logo" src="/assets/images/favicon.svg" alt="thevillagehacker" width="32" height="32">
                 <span class="status-dot" title="online"></span>
             </a>
             <div class="nav-right">
+                <a href="/" class="nav-link nav-link-active">Home</a>
                 <a href="/blog.html" class="nav-link">Blogs</a>
                 <a href="/ctf.html" class="nav-link">CTF Writeups</a>
                 <a href="/about.html" class="nav-link">About</a>
@@ -52,34 +53,78 @@
         </div>
     </nav>
 
-    <div class="container landing-container" id="main">
-
-        <header class="home-profile">
-            <h1 class="home-name">The Village Hacker</h1>
-            <p class="home-line">Security researcher and CTF player.</p>
-        </header>
-
-        <div class="home-feed">
-            <article class="home-item">
-                <h2><a href="/posts/ni8mare-n8n-unauth-rce.html">Ni8mare: Unauthenticated File Read in n8n Form Workflows</a></h2>
-                <time datetime="2026-04-17">Apr 17, 2026</time>
-                <p>Breakdown of CVE-2026-21858. A content-type mix-up in n8n form workflows lets an unauthenticated caller choose which file the server reads. Fixed in 1.121.0.</p>
-            </article>
-            <article class="home-item">
-                <h2><a href="/posts/os-command-injection-login-rce.html">Unauthenticated OS Command Injection in a Login Pre-Check</a></h2>
-                <time datetime="2024-12-10">Dec 10, 2024</time>
-                <p>How a Windows-hosted asset management app turned username existence checks into out-of-band command execution and PowerShell reverse shells — with the theory behind testing auth for OS sinks.</p>
-            </article>
-            <article class="home-item">
-                <h2><a href="/posts/hotel-subscription-payment-logic.html">Free Diamond Memberships: Payment Logic vs Encrypted Add-On APIs</a></h2>
-                <time datetime="2023-10-31">Oct 31, 2023</time>
-                <p>Reversing client-side AES on a hotel booking platform and abusing payment_method / membership flags to activate Diamond benefits without paying — a business-logic chain under crypto friction.</p>
-            </article>
-            <p class="home-more"><a href="/blog.html">All posts</a></p>
+    <div class="board" id="main">
+        <p class="board-prompt">$ whoami</p>
+        <h1 class="board-title">Naveen Jagadeesan</h1>
+        <p class="board-lead">I break web, API, mobile and thick-client apps, then write up how.</p>
+        <div class="board-actions">
+            <a class="board-btn board-btn-primary" href="/blog.html">Read the research</a>
+            <a class="board-btn" href="https://github.com/thevillagehacker" target="_blank" rel="noopener">GitHub</a>
         </div>
 
-        <footer class="landing-footer">
-            <span class="footer-left">© <span id="year"></span> thevillagehacker · built with curiosity &amp; caffeine</span>
+        <div class="board-stats">
+            <a class="board-stat" href="/blog.html">
+                <strong>9</strong>
+                <span>research posts</span>
+            </a>
+            <a class="board-stat" href="/ctf.html">
+                <strong>76</strong>
+                <span>CTF writeups</span>
+            </a>
+            <a class="board-stat" href="https://github.com/thevillagehacker/Bug-Hunting-Arsenal" target="_blank" rel="noopener">
+                <strong>266</strong>
+                <span>stars on Bug-Hunting-Arsenal</span>
+            </a>
+        </div>
+
+        <section class="board-section" aria-label="Featured research">
+            <h2>Featured research</h2>
+            <a class="feat-card" href="/posts/ni8mare-n8n-unauth-rce.html">
+                <p class="feat-meta"><span class="sev sev-pill">critical</span> advisory · CVE-2026-21858 · Apr 2026</p>
+                <h3>Ni8mare: unauthenticated file read in n8n form workflows</h3>
+            </a>
+            <a class="feat-row" href="/posts/os-command-injection-login-rce.html">
+                <span>Unauthenticated OS command injection in a login pre-check</span>
+                <span class="sev">critical</span>
+            </a>
+            <a class="feat-row" href="/posts/mass-assignment-to-database-dump.html">
+                <span>From mass assignment to database dump</span>
+                <span class="sev">critical</span>
+            </a>
+            <a class="feat-row" href="/posts/ato-session-storage-authorization.html">
+                <span>Account takeover via sessionStorage authorization</span>
+                <span class="sev">critical</span>
+            </a>
+        </section>
+
+        <div class="board-split">
+            <section aria-label="Recent boxes">
+                <h2>Recent boxes</h2>
+                <a class="box-row" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2024-06-20-proving_grounds_practice_sybaris" target="_blank" rel="noopener">Sybaris <span>· practice</span></a>
+                <a class="box-row" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2024-05-20-proving_grounds_practice_potfish" target="_blank" rel="noopener">Potfish <span>· practice</span></a>
+                <a class="box-row" href="https://thevillagehacker-security.gitbook.io/ctf-writeups/2024-04-28-proving_grounds_practice_zenphoto" target="_blank" rel="noopener">ZenPhoto <span>· practice</span></a>
+                <a class="board-more" href="/ctf.html">All 76 writeups →</a>
+            </section>
+            <section id="tools" aria-label="Tools I build">
+                <h2>Tools I build</h2>
+                <a class="box-row" href="https://github.com/thevillagehacker/Phantom-Proxy" target="_blank" rel="noopener">Phantom-Proxy <span>· devtools ext</span></a>
+                <a class="box-row" href="https://github.com/thevillagehacker/JWT-auditor" target="_blank" rel="noopener">JWT-auditor <span>· Go</span></a>
+                <a class="box-row" href="https://github.com/thevillagehacker/Bug-Hunting-Arsenal" target="_blank" rel="noopener">Bug-Hunting-Arsenal <span>· shell</span></a>
+                <a class="board-more" href="https://github.com/thevillagehacker" target="_blank" rel="noopener">GitHub →</a>
+            </section>
+        </div>
+
+        <footer class="board-foot">
+            <span>built with curiosity &amp; caffeine</span>
+            <span class="board-foot-links">
+                <a href="https://github.com/thevillagehacker" target="_blank" rel="noopener">github</a>
+                <span aria-hidden="true">·</span>
+                <a href="https://linkedin.com/in/thevillagehacker" target="_blank" rel="noopener">linkedin</a>
+                <span aria-hidden="true">·</span>
+                <a href="https://x.com/thevillagehackr" target="_blank" rel="noopener">x</a>
+                <span aria-hidden="true">·</span>
+                <a href="/rss.xml">rss</a>
+            </span>
         </footer>
     </div>
 
